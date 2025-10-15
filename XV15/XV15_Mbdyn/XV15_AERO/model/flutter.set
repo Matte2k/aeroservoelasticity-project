@@ -1,0 +1,13 @@
+# === flutter test variables ============================================
+# time variables
+set: const real dt      = 0.00500; #0.00100; 
+set: const real t_end   = 20.00000; 
+set: const real t_start = 0.00000;
+# force variables   [page 65 mbdyn-input.pdf]
+set: const real f_start   = 6.00000;
+set: const real f_angvel  = 3.5*2*pi;
+set: const real f_amp     = 0;
+    set: const real f_ncycle  = 2;
+set: const real f_initval = 0;
+# air speed
+set: real air_speed = 149;

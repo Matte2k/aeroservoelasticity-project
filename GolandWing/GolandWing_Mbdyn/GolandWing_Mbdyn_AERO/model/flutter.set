@@ -1,0 +1,2 @@
+set: real C = 1000;
+set: real air_speed = 139;

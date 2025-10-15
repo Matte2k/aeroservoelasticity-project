@@ -1,0 +1,29 @@
+
+SOL 103
+CEND
+
+ECHO       = NONE
+DISPLACEMENT = ALL
+
+
+MPC = 9000
+SPC = 101
+METHOD = 1
+WEIGHTCHECK=YES
+
+BEGIN BULK
+
+SPC          101    1001  123456      0.
+SPC          101  100100              0. 
+SPC          101  100200              0. 
+SPC          101  100300              0.
+MPCADD      9000    8000
+
+EIGR, 1,MGIV,,,,6
+,MASS
+
+INCLUDE 'LAB_wing_v01.bdf'
+INCLUDE 'LAB_swashplate_v01.bdf'
+INCLUDE 'LAB_nacelle_v01.bdf'
+
+ENDDATA

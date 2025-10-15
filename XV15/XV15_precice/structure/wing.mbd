@@ -1,0 +1,113 @@
+# === data ======================================================
+begin: data;
+  problem: initial value;
+end: data;
+
+include: "model/wing.set";
+
+# === initial value problem =====================================
+begin: initial value;
+  initial time: t_start;
+  final time: t_end;
+  time step: dt;
+
+  max iterations: 25000;
+  tolerance: 1.000000e-02;
+  derivatives tolerance: 1e-3;
+  derivatives max iterations: 100;
+  derivatives coefficient: 1.000000e-03, auto, max iterations, 100, factor, 3.0;
+  linear solver: naive, colamd, pivot factor, 1e-5;
+  method: ms, cosine, 0., pi/0.01, 0.6/2, half, 0.; 
+  output: counter;
+	/*eigenanalysis: t_end,
+		output matrices,
+		output eigenvectors,
+		output geometry,
+		upper frequency limit, 50,
+		lower frequency limit, 1e-4,
+		use lapack;
+  */
+end: initial value;
+
+
+# === control data ==============================================
+begin: control data;
+  structural nodes:     +1        # central
+                        +10       # right wing
+                        +5        # right flap
+                        +3;       # nacelle
+  rigid bodies:         +3        # nacelle mass
+                        +5        # flap mass 
+                        +7;       # wing masses
+  joints:               +1        # ground clamp
+                        +3        # right flap (2 total joint managed by driven)
+                        +2;       # right nacelle
+  beams:                +1        # connection aerosurface
+                        +1        # connection nacelle
+                        +2        # right flap
+                        +1        # right nacelle
+                        +3;       # right wing
+  forces:               +1;       # exciting force
+
+  default output: reference frames;
+	default orientation: orientation vector;
+  output results: netcdf, no text;
+
+end: control data;
+
+# === reference frame ===========================================
+  include: "model/wing.ref";
+
+# === nodes =====================================================
+begin: nodes;
+  include: "model/wing.nod";
+end: nodes;
+
+# === elements ==================================================
+begin: elements;
+
+  #> === Bodies ===
+
+  include: "model/wing_beam.elm";
+  include: "model/wing_body.elm";
+
+  #> === Joints ===
+
+  include: "model/wing_joint.elm";
+
+  force: 9, external structural,
+    socket,
+      create, yes,
+      path, "$MBSOCK",
+      no signal,
+    coupling, tight, #tight, #, loose
+    sorted, yes,
+    orientation, orientation vector,
+    accelerations, yes,
+    12,
+    # wing right beam
+    GROUND + RIGHT + 2,
+    GROUND + RIGHT + 3,
+    GROUND + RIGHT + 4,
+    GROUND + RIGHT + 5,
+    GROUND + RIGHT + 6,
+    GROUND + RIGHT + 7,
+    GROUND + RIGHT + 8,
+    # flap right beam
+    FLAP + RIGHT + 1,
+    FLAP + RIGHT + 2,
+    FLAP + RIGHT + 3,
+    FLAP + RIGHT + 4,
+    FLAP + RIGHT + 5;
+    
+  #inertia: 1, 
+  #position, reference, global, null,
+  #      body, all, output, log;
+
+  /*air properties: 1.225, 340, 
+                  1, 0, 0,
+                  const, air_speed;*/
+
+end: elements;
+
+# vim:ft=mbd

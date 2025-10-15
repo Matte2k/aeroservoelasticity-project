@@ -1,0 +1,99 @@
+# right wing
+structural:  GROUND + RIGHT, dynamic,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 1, dynamic,
+    reference, GROUND + RIGHT, GAP_wing/2, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 2, dynamic,
+    reference, GROUND + RIGHT, GAP_wing, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 3, dynamic,
+    reference, GROUND + RIGHT, 1.234219, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 4, dynamic,
+    reference, GROUND + RIGHT, FLAP_inboard, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 5, dynamic,
+    reference, GROUND + RIGHT, 2.609045, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 6, dynamic,
+    reference, GROUND + RIGHT, 3.208043, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 7, dynamic,
+    reference, GROUND + RIGHT, 3.807041, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 8, dynamic,
+    reference, GROUND + RIGHT, FLAP_outboard, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 9, dynamic,
+    reference, GROUND + RIGHT, GAP_nacelle/2 + FLAP_outboard, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  GROUND + RIGHT + 10, dynamic,
+    reference, GROUND + RIGHT, FLAP_outboard + GAP_nacelle, 0, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+
+# flap right
+structural:  FLAP + RIGHT + 1, dynamic,
+    reference, GROUND + RIGHT, FLAP_inboard, -Chord*(FLAP_location-EA_location)/100, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  FLAP + RIGHT + 2, dynamic,
+    reference, GROUND + RIGHT, 2.609045, -Chord*(FLAP_location-EA_location)/100, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  FLAP + RIGHT + 3, dynamic,
+    reference, GROUND + RIGHT, 3.208043, -Chord*(FLAP_location-EA_location)/100, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  FLAP + RIGHT + 4, dynamic,
+    reference, GROUND + RIGHT, 3.807041, -Chord*(FLAP_location-EA_location)/100, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+
+structural:  FLAP + RIGHT + 5, dynamic,
+    reference, GROUND + RIGHT, FLAP_outboard, -Chord*(FLAP_location-EA_location)/100, 0,
+    reference, GROUND + RIGHT, eye,
+    reference, GROUND + RIGHT, null,
+    reference, GROUND + RIGHT, null;
+

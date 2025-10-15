@@ -1,0 +1,246 @@
+MSC Nastran V2024.1 (Intel Windows 10 Home 6.2 9200) Control File: 
+----------------------------------------------------------------- 
+Nastran BUFFSIZE=8193 $(c:/program files/msc.software/napa_se/20241/nastran/conf/nast20241.rcf[2])
+JID='d:/megasync/aeroservoelasticity/ase_project/golandwing_nastran/flutter_nastran/goland_base/goland_145_panel_30x16.bdf'
+OUT='./goland_145_panel_30x16'
+MEM=1144MB      $ 
+PMEM=0+
+MACH='Intel'
+OPER='Windows 10 Home'
+OSV='6.2 9200'
+MODEL='Intel(R) Core(TM) i7-8750H CPU (LAPTOP-F097AS07)'
+NPROC='12'
+CONFIG=6
+NPROC=12
+symbol=DELDIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/del' $(program default)
+symbol=DEMODIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/demo' $(program default)
+symbol=SSSALTERDIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/sssalter' $(program default)
+symbol=TPLDIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/tpl' $(program default)
+SDIR='d:/nastranscratch/goland_145_panel_30x16.T14636_40'
+DBS='d:/nastranscratch/goland_145_panel_30x16.T14636_40'
+SCR='yes'
+SMEM=100
+BPOOL=114MB
+DMPMEM=0
+NEWDEL='c:/program files/msc.software/napa_se/20241/nastran/msc20241/win64i8/SSS'
+DEL='MSCDEF'
+SPOTWELD=''
+UDR=''
+DML=MSCDEF
+SDL=MSCDEF
+AUTH='EDU'
+AUTHQUE=20
+MSGCAT='c:/program files/msc.software/napa_se/20241/nastran/msc20241/win64i8/analysis.msg'
+MSGDEST='f06'
+NEWS='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/news.txt'
+----------------------------------------------------------------- 
+MSC_ISHELLPATH=d:\megasync\aeroservoelasticity\ase_project\golandwing_nastran\flutter_nastran\goland_base 
+MSC_JIDPATH= 
+PATH=c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\nvidia;c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\intel\bin64;c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\lib;c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8;C:\Program Files\MSC.Software\NaPa_SE\20241\Patran\bin;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\iCLS\;C:\Program Files\Intel\Intel(R) Management Engine Components\iCLS\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Wolfram Research\WolframScript\;C:\Program Files\MATLAB\R2024a\bin;;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Users\Matte\AppData\Local\Microsoft\WindowsApps;C:\Users\Matte\AppData\Local\GitHubDesktop\bin; 
+SCA_SERVICE_CATALOG=c:\program files\msc.software\napa_se\20241\nastran\msc20241\res\SCAServiceCatalog.xml 
+SCA_RESOURCE_DIR=c:\program files\msc.software\napa_se\20241\nastran\msc20241\res 
+Cmd Line:    C:\Program Files\MSC.Software\NaPa_SE\20241\Nastran\msc20241\win64i8\nastran.exe JID=D:\MEGAsync\Aeroservoelasticity\ASE_Project\GolandWing_Nastran\FLUTTER_NASTRAN\Goland_Base\Goland_145_Panel_30x16.bdf 
+Current Dir: D:\MEGAsync\Aeroservoelasticity\ASE_Project\GolandWing_Nastran\FLUTTER_NASTRAN\Goland_Base 
+Time Cmd:    c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\msctime 
+Executable:  c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\analysis.exe 
+Arch= Kywd:  [Not specified]  
+MSC_MSG:     stderr  
+FPE:         yes  
+----------------------------------------------------------------- 
+Current resource limits:
+ Physical memory:                    16235 MB
+ Physical memory available:           7583 MB
+ Paging file size:                   17259 MB
+ Paging file size available:          4794 MB
+ Virtual memory:                 134217727 MB
+ Virtual memory available:       134213507 MB
+----------------------------------------------------------------- 
+System configuration:
+ Hostname:         LAPTOP-F097AS07.dot1x.polimi.it
+ Architecture:     win64i8
+ Platform:         Intel Windows 10 Home 6.2 9200 (Windows Compute Cluster)
+ Model:            Intel(R) Core(TM) i7-8750H CPU
+ Clock freq.:      3378 MHz
+ Number of CPUs:   12
+ Number of CPUs:   0 ( limited by PBS )
+ Executable:       standard
+ Raw model ID:     6
+ Config number:    6
+ Physical memory:  16235 MB
+ Virtual memory:   17259 MB
+ Numeric format:   64-bit little-endian IEEE.
+ Bytes per word:   8
+ Disk block size:  512 bytes (64 words)
+ Remote shell cmd: "c:/program files/msc.software/napa_se/20241/nastran/msc20241/win64i8/mscrmtcmd.exe" (Windows non-CCS nodes, UNIX)
+                   <ccs_cmd> (Windows CCS nodes)
+----------------------------------------------------------------- 
+MSC Nastran started  Mon Mar  3 10:18:41 WEST 2025 
+ 10:18:43  Beginning Analysis
+SCA Kernel 30.0.935612 successfully initialized
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\libimalloc.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\mkl_core.2.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\mkl_intel_thread.2.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\mkl_rt.2.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\MSCblas.dll" has been loaded.
+
+ 10:18:43  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:43  -------------------------------------------------------------
+ 10:18:43  Acquired 1 license for Student Edition Nastran
+
+
+ 10:18:43  MSC Authorization Information - System Attributes (1004, 0)
+ 10:18:43  -----------------------------------------------------------
+  Date:          Mon Mar  3 10:18:43 2025
+  LAPI Version:  LAPI 12.0.0 (CL NOTSET) (FLEXlm 11.16.3.0)
+  License Mode:  Student Edition
+
+  * * * * * * * * * * * * * * * * * * * *
+  * * * * * * * * * * * * * * * * * * * *
+  * *                                 * *
+  * *   MSC Customer Entitlement ID   * *
+  * *        c46d5caf-G898BC12        * *
+  * *                                 * *
+  * * * * * * * * * * * * * * * * * * * *
+  * * * * * * * * * * * * * * * * * * * *
+
+ 10:18:43  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:43  -------------------------------------------------------------
+ 10:18:43  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+Beginning bulk data processing using the IFPStar component.
+For more information on IFPStar, please see KB article KB8019200
+on our support pages, at http://simcompanion.hexagon.com.
+
+ 10:18:43  Reading INCLUDE file "D:\MEGAsync\Aeroservoelasticity\ASE_Project\GolandWing_Nastran\FLUTTER_NASTRAN\Goland_Base\Goland_Grid_Base.bdf"
+ 10:18:43  309 records read from INCLUDE file "D:\MEGAsync\Aeroservoelasticity\ASE_Project\GolandWing_Nastran\FLUTTER_NASTRAN\Goland_Base\Goland_Grid_Base.bdf"
+ 10:18:43  74 records read from JID file "d:/megasync/aeroservoelasticity/ase_project/golandwing_nastran/flutter_nastran/goland_base/goland_145_panel_30x16.bdf"
+ 10:18:43  A total of 383 records were read from 2 files.
+
+Processing of bulk data entries is complete.
+
+
+ 10:18:43  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:43  -------------------------------------------------------------
+ 10:18:43  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:43  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:43  -------------------------------------------------------------
+ 10:18:43  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+ 10:18:43  Finite element model generation started.
+ 10:18:43  Finite element model generated 558 degrees of freedom.
+ 10:18:43  Finite element model generation successfully completed.
+ 10:18:43  Application of Loads and Boundary Conditions to the finite element model started.
+ 10:18:43  Application of Loads and Boundary Conditions to the finite element model successfully completed.
+ 10:18:43  Solution of the system equations for normal modes started.
+ 10:18:43  Solution of the system equations for normal modes successfully completed.
+
+ 10:18:43  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:43  -------------------------------------------------------------
+ 10:18:43  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:43  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:43  -------------------------------------------------------------
+ 10:18:43  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:44  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:44  -------------------------------------------------------------
+ 10:18:44  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:44  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:44  -------------------------------------------------------------
+ 10:18:44  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:44  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:44  -------------------------------------------------------------
+ 10:18:44  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:45  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:45  -------------------------------------------------------------
+ 10:18:45  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:45  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:45  -------------------------------------------------------------
+ 10:18:45  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:45  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:45  -------------------------------------------------------------
+ 10:18:45  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:46  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:46  -------------------------------------------------------------
+ 10:18:46  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:46  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:46  -------------------------------------------------------------
+ 10:18:46  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:46  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:46  -------------------------------------------------------------
+ 10:18:46  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:47  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:47  -------------------------------------------------------------
+ 10:18:47  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:47  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:47  -------------------------------------------------------------
+ 10:18:47  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:47  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:47  -------------------------------------------------------------
+ 10:18:47  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:48  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:48  -------------------------------------------------------------
+ 10:18:48  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+
+ 10:18:48  MSC Authorization Information - Checkout Successful (1016, 0)
+ 10:18:48  -------------------------------------------------------------
+ 10:18:48  Acquired 1 license for Student Edition Nastran Aero - Basic
+
+ 10:18:49  18 records read from JID file "d:/megasync/aeroservoelasticity/ase_project/golandwing_nastran/flutter_nastran/goland_base/goland_145_panel_30x16.bdf"
+ 10:18:49  NSEXIT: EXIT(0)
+ 10:18:49  Analysis complete  0
+Real:        6.386 seconds ( 0:00:06.386)
+User:        6.078 seconds ( 0:00:06.078)
+Sys:         0.328 seconds ( 0:00:00.328)
+ ==================================================
+ OS:                           6.2
+ OEM ID:                       9
+ Model:                        Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz  
+ Number of processors:         12
+ Page size:                    4096
+ Processor type:               8664
+ Minimum application address:  10000
+ Maximum application address:  fffeffff
+ Active processor mask:        4095
+ Nsocket:                      1
+ Ncore:                        6  ( 1 X 6 )
+ HyperThreading:               On
+ Ram:                          16235 Mb
+ ==================================================
+ Time Summary                 CPU       Wall   ( Time in Seconds )
+ Consider using SOLVE=AUTO if you have not.
+ =====================================================
+ Detailed performance information can be found in the 
+ "MSC Nastran High Performance Computing User's Guide"
+ =====================================================
+MSC Nastran finished Mon Mar  3 10:18:49 WEST 2025 

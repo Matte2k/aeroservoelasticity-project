@@ -1,0 +1,450 @@
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type output frequency not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 20
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 20 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 21
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 21 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 22
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 22 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 23
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 23 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 24
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 24 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 25
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 25 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 26
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 26 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 27
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 27 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 28
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 28 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 29
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 29 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 30
+03/24/2025 02:59:14 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 30 not found. Creating it..
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 20
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 20. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 21
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 21. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 22
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 22. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 23
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 23. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 24
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 24. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 22
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 22. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 23
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 23. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 24
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 24. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 25
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 25. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 26
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 26. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 27
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 27. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 28
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 28. Creating it.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:281] - BLENDYN::parse_clamp(): Parsing clamp 0
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:295] - BLENDYN::parse_clamp(): didn't find entry in elements dictionary for clamp 0. Creating it.
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type inertia not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type mass not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jcg not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Vcg not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Wcg not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg-X not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*(Xcg-X) not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J(X) not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*J(X)*R not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Rp not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Thetap not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jp not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type beta not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type gamma not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node dofs not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node eqs not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node labels not implemented yet. Skipping...
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:1016] - BLENDYN_OT_read_mbdyn_log_file::execute(): MBDyn model imported successfully
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 20 to scene and associated with object node_20
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 21 to scene and associated with object node_21
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 22 to scene and associated with object node_22
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 23 to scene and associated with object node_23
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 24 to scene and associated with object node_24
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 25 to scene and associated with object node_25
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 26 to scene and associated with object node_26
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 27 to scene and associated with object node_27
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 28 to scene and associated with object node_28
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 29 to scene and associated with object node_29
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 30 to scene and associated with object node_30
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:2350] - BLENDYN_OT_node_import_all::execute(): All MBDyn nodes imported successfully
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 20 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 21 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 22 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 23 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 24 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 22 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 23 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 24 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 25 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 26 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 27 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 28 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_clamp::execute(): Element clamp 0 imported correctly.
+03/24/2025 02:59:14 PM - INFO - [blendyn.py:908] - BLENDYN_OT_standard_import::execute(): BLENDYN_OT_standard_import::modal(): Done.
+03/24/2025 02:59:59 PM - INFO - [components.py:213] - BLENDYN_OT_component_add_cancel::execute(): component add aborted.
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 6
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 03:12:02 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 6
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 03:12:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 5
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 03:15:01 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 4
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 03:15:49 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 5
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 03:16:07 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 4
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 04:31:04 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 4
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 04:31:10 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 3
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 04:32:16 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 04:32:17 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 04:32:17 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 2
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 108
+03/24/2025 04:36:22 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 120
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type output frequency not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 20
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 20. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 21
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 21. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 22
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 22. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 23
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 23. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 24
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 24. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 25
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 25. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 26
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 26. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 27
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 27. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 28
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 28. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 29
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 29. Updating it.
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 30
+03/24/2025 04:37:51 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 30. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 20
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 20
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 20. Creating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 21
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 21
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 21. Creating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 22
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 22
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 22. Creating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 23
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 23
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 23. Creating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 24
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 24
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 24. Creating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 22
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 22. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 23
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 23. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 24
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 24. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 25
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 25. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 26
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 26. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 27
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 27. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 28
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 28. Updating it.
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:281] - BLENDYN::parse_clamp(): Parsing clamp 0
+03/24/2025 04:37:51 PM - INFO - [utilslib.py:288] - BLENDYN::parse_clamp(): found existing entry in elements dictionary for clamp 0. Updating it.
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type inertia not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type mass not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jcg not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Vcg not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Wcg not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg-X not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*(Xcg-X) not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J(X) not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*J(X)*R not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Rp not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Thetap not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jp not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type beta not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type gamma not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node dofs not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node eqs not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node labels not implemented yet. Skipping...
+03/24/2025 04:37:51 PM - WARNING - [blendyn.py:969] - BLENDYN_OT_read_mbdyn_log_file::execute(): Some of the nodes/elements are missing in the new .log file
+03/24/2025 04:37:53 PM - ERROR - [blendyn.py:903] - BLENDYN_OT_standard_import::execute(): BLENDYN_OT_standard_import::modal(): something went wrong during the automatic import.  See the .bylog file for details
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type output frequency not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 20
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 20. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 21
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 21. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 22
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 22. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 23
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 23. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 24
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 24. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 25
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 25. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 26
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 26. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 27
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 27. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 28
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 28. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 29
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 29. Updating it.
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 30
+03/24/2025 04:37:57 PM - INFO - [nodelib.py:181] - BLENDYN::parse_node(): Found existing entry in nodes dictionary for node 30. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 20
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 20
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 20. Creating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 21
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 21
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 21. Creating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 22
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 22
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 22. Creating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 23
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 23
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 23. Creating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 24
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 24
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 24. Creating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 22
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 22. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 23
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 23. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 24
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 24. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 25
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 25. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 26
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 26. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 27
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 27. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 28
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_body(): found existing entry in elements dictionary for body 28. Updating it.
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:281] - BLENDYN::parse_clamp(): Parsing clamp 0
+03/24/2025 04:37:57 PM - INFO - [utilslib.py:288] - BLENDYN::parse_clamp(): found existing entry in elements dictionary for clamp 0. Updating it.
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type inertia not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type mass not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jcg not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Vcg not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Wcg not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg-X not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*(Xcg-X) not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J(X) not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*J(X)*R not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Rp not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Thetap not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jp not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type beta not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type gamma not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node dofs not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node eqs not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node labels not implemented yet. Skipping...
+03/24/2025 04:37:57 PM - WARNING - [blendyn.py:969] - BLENDYN_OT_read_mbdyn_log_file::execute(): Some of the nodes/elements are missing in the new .log file
+03/24/2025 04:37:59 PM - ERROR - [blendyn.py:903] - BLENDYN_OT_standard_import::execute(): BLENDYN_OT_standard_import::modal(): something went wrong during the automatic import.  See the .bylog file for details
+03/24/2025 04:37:59 PM - INFO - [blendyn.py:1148] - BLENDYN_OT_clear_data::execute(): Cleared MBDyn data.
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type output frequency not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 20
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 20 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 21
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 21 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 22
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 22 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 23
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 23 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 24
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 24 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 25
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 25 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 26
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 26 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 27
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 27 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 28
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 28 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 29
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 29 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:173] - BLENDYN::parse_node(): Parsing node 30
+03/24/2025 04:38:05 PM - INFO - [nodelib.py:206] - BLENDYN::parse_node(): Existing entry in nodes dictionary for node 30 not found. Creating it..
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 20
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 20. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 21
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 21. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 22
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 22. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 23
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 23. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_beam3(): Parsing beam3 24
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_beam3(): didn't find entry in elements dictionary for beam3 24. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 22
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 22. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 23
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 23. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 24
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 24. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 25
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 25. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 26
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 26. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 27
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 27. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_body(): Parsing body 28
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_body(): didn't find entry in elements dictionary for body 28. Creating it.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:281] - BLENDYN::parse_clamp(): Parsing clamp 0
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:295] - BLENDYN::parse_clamp(): didn't find entry in elements dictionary for clamp 0. Creating it.
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type inertia not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type mass not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jcg not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Vcg not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Wcg not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Xcg-X not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*(Xcg-X) not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type J(X) not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type R^T*J(X)*R not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Rp not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Thetap not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type Jp not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type beta not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type gamma not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node dofs not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node eqs not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - WARNING - [elementlib.py:118] - BLENDYN::parse_elements(): Element type struct node labels not implemented yet. Skipping...
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:1016] - BLENDYN_OT_read_mbdyn_log_file::execute(): MBDyn model imported successfully
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 20 to scene and associated with object node_20
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 21 to scene and associated with object node_21
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 22 to scene and associated with object node_22
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 23 to scene and associated with object node_23
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 24 to scene and associated with object node_24
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 25 to scene and associated with object node_25
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 26 to scene and associated with object node_26
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 27 to scene and associated with object node_27
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 28 to scene and associated with object node_28
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 29 to scene and associated with object node_29
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2343] - BLENDYN_OT_node_import_all::execute(): added node 30 to scene and associated with object node_30
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:2350] - BLENDYN_OT_node_import_all::execute(): All MBDyn nodes imported successfully
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 20 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 21 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 22 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 23 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_beam3::execute(): Element beam3 24 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 22 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 23 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 24 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 25 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 26 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 27 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_body::execute(): Element body 28 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [utilslib.py:366] - BLENDYN_OT_import_clamp::execute(): Element clamp 0 imported correctly.
+03/24/2025 04:38:05 PM - INFO - [blendyn.py:908] - BLENDYN_OT_standard_import::execute(): BLENDYN_OT_standard_import::modal(): Done.

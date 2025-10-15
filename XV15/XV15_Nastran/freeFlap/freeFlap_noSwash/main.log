@@ -1,0 +1,139 @@
+MSC Nastran V2024.1 (Intel Windows 10 Home 6.2 9200) Control File: 
+----------------------------------------------------------------- 
+Nastran BUFFSIZE=8193 $(c:/program files/msc.software/napa_se/20241/nastran/conf/nast20241.rcf[2])
+JID='c:/users/matte/desktop/xv15_nastran/simplified/main.bdf'
+OUT='./main'
+MEM=1144MB      $ 
+PMEM=0+
+MACH='Intel'
+OPER='Windows 10 Home'
+OSV='6.2 9200'
+MODEL='Intel(R) Core(TM) i7-8750H CPU (LAPTOP-F097AS07)'
+NPROC='12'
+CONFIG=6
+NPROC=12
+symbol=DELDIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/del' $(program default)
+symbol=DEMODIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/demo' $(program default)
+symbol=SSSALTERDIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/sssalter' $(program default)
+symbol=TPLDIR='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/tpl' $(program default)
+SDIR='d:/nastranscratch/main.T1700_44'
+DBS='d:/nastranscratch/main.T1700_44'
+SCR='yes'
+SMEM=100
+BPOOL=114MB
+DMPMEM=0
+NEWDEL='c:/program files/msc.software/napa_se/20241/nastran/msc20241/win64i8/SSS'
+DEL='MSCDEF'
+SPOTWELD=''
+UDR=''
+DML=MSCDEF
+SDL=MSCDEF
+AUTH='EDU'
+AUTHQUE=20
+MSGCAT='c:/program files/msc.software/napa_se/20241/nastran/msc20241/win64i8/analysis.msg'
+MSGDEST='f06'
+NEWS='c:/program files/msc.software/napa_se/20241/nastran/msc20241/nast/news.txt'
+----------------------------------------------------------------- 
+MSC_ISHELLPATH=c:\users\matte\desktop\xv15_nastran\simplified 
+MSC_JIDPATH= 
+PATH=c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\nvidia;c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\intel\bin64;c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\lib;c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8;C:\Program Files\MSC.Software\NaPa_SE\20241\Patran\bin;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\iCLS\;C:\Program Files\Intel\Intel(R) Management Engine Components\iCLS\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Wolfram Research\WolframScript\;C:\Program Files\MATLAB\R2024a\bin;;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Users\Matte\AppData\Local\Microsoft\WindowsApps;C:\Users\Matte\AppData\Local\GitHubDesktop\bin 
+SCA_SERVICE_CATALOG=c:\program files\msc.software\napa_se\20241\nastran\msc20241\res\SCAServiceCatalog.xml 
+SCA_RESOURCE_DIR=c:\program files\msc.software\napa_se\20241\nastran\msc20241\res 
+Cmd Line:    C:\Program Files\MSC.Software\NaPa_SE\20241\Nastran\msc20241\win64i8\nastran.exe JID=C:\Users\Matte\Desktop\XV15_Nastran\Simplified\MAIN.bdf 
+Current Dir: C:\Users\Matte\Desktop\XV15_Nastran\Simplified 
+Time Cmd:    c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\msctime 
+Executable:  c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\analysis.exe 
+Arch= Kywd:  [Not specified]  
+MSC_MSG:     stderr  
+FPE:         yes  
+----------------------------------------------------------------- 
+Current resource limits:
+ Physical memory:                    16235 MB
+ Physical memory available:           8235 MB
+ Paging file size:                   17780 MB
+ Paging file size available:          7766 MB
+ Virtual memory:                 134217727 MB
+ Virtual memory available:       134213508 MB
+----------------------------------------------------------------- 
+System configuration:
+ Hostname:         LAPTOP-F097AS07.lan
+ Architecture:     win64i8
+ Platform:         Intel Windows 10 Home 6.2 9200 (Windows Compute Cluster)
+ Model:            Intel(R) Core(TM) i7-8750H CPU
+ Clock freq.:      3392 MHz
+ Number of CPUs:   12
+ Number of CPUs:   0 ( limited by PBS )
+ Executable:       standard
+ Raw model ID:     6
+ Config number:    6
+ Physical memory:  16235 MB
+ Virtual memory:   17780 MB
+ Numeric format:   64-bit little-endian IEEE.
+ Bytes per word:   8
+ Disk block size:  512 bytes (64 words)
+ Remote shell cmd: "c:/program files/msc.software/napa_se/20241/nastran/msc20241/win64i8/mscrmtcmd.exe" (Windows non-CCS nodes, UNIX)
+                   <ccs_cmd> (Windows CCS nodes)
+----------------------------------------------------------------- 
+MSC Nastran started  Sun Feb 23 15:06:44 WEST 2025 
+ 15:06:46  Beginning Analysis
+SCA Kernel 30.0.935612 successfully initialized
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\libimalloc.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\mkl_core.2.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\mkl_intel_thread.2.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\mkl_rt.2.dll" has been loaded.
+BLAS/LAPACK .dll "c:\program files\msc.software\napa_se\20241\nastran\msc20241\win64i8\MSCblas.dll" has been loaded.
+
+ 15:06:46  MSC Authorization Information - Checkout Successful (1016, 0)
+ 15:06:46  -------------------------------------------------------------
+ 15:06:46  Acquired 1 license for Student Edition Nastran
+
+
+Beginning bulk data processing using the IFPStar component.
+For more information on IFPStar, please see KB article KB8019200
+on our support pages, at http://simcompanion.hexagon.com.
+
+ 15:06:48  Reading INCLUDE file "C:\Users\Matte\Desktop\XV15_Nastran\Simplified\LAB_wing_v01.bdf"
+ 15:06:48  161 records read from INCLUDE file "C:\Users\Matte\Desktop\XV15_Nastran\Simplified\LAB_wing_v01.bdf"
+ 15:06:48  Reading INCLUDE file "C:\Users\Matte\Desktop\XV15_Nastran\Simplified\LAB_nacelle_v01.bdf"
+ 15:06:48  29 records read from INCLUDE file "C:\Users\Matte\Desktop\XV15_Nastran\Simplified\LAB_nacelle_v01.bdf"
+ 15:06:48  23 records read from JID file "c:/users/matte/desktop/xv15_nastran/simplified/main.bdf"
+ 15:06:48  A total of 213 records were read from 3 files.
+
+Processing of bulk data entries is complete.
+
+ 15:06:48  Finite element model generation started.
+ 15:06:48  Finite element model generated 222 degrees of freedom.
+ 15:06:48  Finite element model generation successfully completed.
+ 15:06:48  Application of Loads and Boundary Conditions to the finite element model started.
+ 15:06:48  Application of Loads and Boundary Conditions to the finite element model successfully completed.
+ 15:06:48  Solution of the system equations for normal modes started.
+ 15:06:48  Solution of the system equations for normal modes successfully completed.
+ 15:06:48  Normal modes analysis completed.
+ 15:06:48  13 records read from JID file "c:/users/matte/desktop/xv15_nastran/simplified/main.bdf"
+ 15:06:48  NSEXIT: EXIT(0)
+ 15:06:48  Analysis complete  0
+Real:        2.317 seconds ( 0:00:02.317)
+User:        0.187 seconds ( 0:00:00.187)
+Sys:         0.171 seconds ( 0:00:00.171)
+ ==================================================
+ OS:                           6.2
+ OEM ID:                       9
+ Model:                        Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz  
+ Number of processors:         12
+ Page size:                    4096
+ Processor type:               8664
+ Minimum application address:  10000
+ Maximum application address:  fffeffff
+ Active processor mask:        4095
+ Nsocket:                      1
+ Ncore:                        6  ( 1 X 6 )
+ HyperThreading:               On
+ Ram:                          16235 Mb
+ ==================================================
+ Time Summary                 CPU       Wall   ( Time in Seconds )
+ Consider using SOLVE=AUTO if you have not.
+ =====================================================
+ Detailed performance information can be found in the 
+ "MSC Nastran High Performance Computing User's Guide"
+ =====================================================
+MSC Nastran finished Sun Feb 23 15:06:48 WEST 2025 

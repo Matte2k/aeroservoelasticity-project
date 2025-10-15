@@ -1,0 +1,52 @@
+03/25/2025 05:40:50 PM - ERROR - [eigenlib.py:198] - BLENDYN_OT_eigen_geometry::execute(): Output for node 0 not found. It will not be animated
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 13
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/25/2025 05:40:51 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 12
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/25/2025 06:17:35 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 11
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/25/2025 06:19:03 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/25/2025 06:19:43 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 10
+03/25/2025 06:19:43 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/25/2025 06:19:43 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/25/2025 06:19:43 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/25/2025 06:19:43 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/25/2025 06:19:44 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/25/2025 06:19:44 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/25/2025 06:19:44 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/25/2025 06:19:44 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/25/2025 06:19:44 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96
+03/25/2025 06:19:53 PM - ERROR - [eigenlib.py:198] - BLENDYN_OT_eigen_geometry::execute(): Output for node 0 not found. It will not be animated
+03/25/2025 06:19:54 PM - INFO - [eigenlib.py:266] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating mode 10
+03/25/2025 06:19:54 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 0
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 12
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 24
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 36
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 48
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 60
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 72
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 84
+03/25/2025 06:19:55 PM - INFO - [eigenlib.py:335] - BLENDYN_OT_mbdyn_animate_eigenmode:execute():  animating Object with node_idx = 96

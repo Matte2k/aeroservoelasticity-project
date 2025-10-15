@@ -1,0 +1,102 @@
+# === data ======================================================
+begin: data;
+  problem: initial value;
+end: data;
+
+include: "model/wing.set";    # To be updated
+include: "model/flutter.set";
+
+# === initial value problem =====================================
+begin: initial value;
+  initial time: t_start;
+  final time: t_end;
+  time step: dt;
+
+  max iterations: 250;
+  tolerance: 1.000000e-02;
+  derivatives tolerance: 1e-3;
+  derivatives max iterations: 100;
+  derivatives coefficient: 1.000000e-03, auto, max iterations, 100, factor, 3.0;
+  linear solver: naive, colamd, pivot factor, 1e-5;
+  method: ms, cosine, 0., pi/0.01, 0.6/2, half, 0.; 
+  output: counter;
+	# eigenanalysis: t_end,
+	# 	output matrices,
+	# 	output eigenvectors,
+	# 	output geometry,
+	# 	upper frequency limit, 50,
+	# 	lower frequency limit, 1e-4,
+	# 	use lapack;
+end: initial value;
+
+
+# === control data ==============================================
+begin: control data;
+  structural nodes:     +1        # central
+                        +10       # right wing
+                        +5        # right flap
+                        +3;       # nacelle
+  rigid bodies:         +3        # nacelle mass
+                        +5        # flap mass 
+                        +7;       # wing masses
+  joints:               +1        # ground clamp
+                        +3        # right flap (2 total joint managed by driven)
+                        +2;       # right nacelle
+  beams:                +1        # connection aerosurface
+                        +1        # connection nacelle
+                        +2        # right flap
+                        +1        # right nacelle
+                        +3;       # right wing
+  aerodynamic elements: +3        # right wing
+                        +2;       # right flap
+  forces:               +1;       # exciting force
+  air properties;
+  default output: reference frames;
+	default orientation: orientation vector;
+  output results: netcdf, no text;
+
+end: control data;
+
+# === reference frame ===========================================
+  include: "model/wing.ref";
+
+# === nodes =====================================================
+begin: nodes;
+  include: "model/wing.nod";
+end: nodes;
+
+# === elements ==================================================
+begin: elements;
+
+  #> === Bodies ===
+
+  include: "model/wing_beam.elm";
+  include: "model/wing_body.elm";
+  include: "model/wing_aero.elm";
+
+  #> === Joints ===
+
+  include: "model/wing_joint.elm";
+
+  # NOTE: Must wait for the trim condition to excite... ADD THIS THING
+  force: 8, absolute,                 # FORCE_LABEL, force_type
+  GROUND + RIGHT + 8,                 # NODE_LABEL on which the force act
+  position, 0.,WING_off_M,0.,   #0.,WING_off_M,0.,         # relative arm of the FORCE wrt to NODE_LABEL
+  0.,0.,1.,                           # templateDriveCaller to define FORCE (direction and value)
+    array, 1,                         # define an array composed by one function that define the force value
+    sine, f_start, f_angvel, f_amp, f_ncycle, f_initval;    # function definition
+    #sine, 0.001,  4.5*2*pi, C, 2 , 0;
+    #double step, 0.001,        0.001 + 2*dt,  C, 0,        # t0, tend, ampl, ampl_0 
+    #double step, 0.001 + 3*dt, 0.001 + 5*dt, -C, 0;        # t0, tend, ampl, ampl_0 
+
+  #inertia: 1, 
+  #position, reference, global, null,
+  #      body, all, output, log;
+
+  air properties: 1.225, 340.,           # Air density and speed of sound
+                  1., 0., 0., air_speed;     # templateDriveCaller to define Air speed direction (?)
+                  #const, air_speed;     # Air speed value
+
+end: elements;
+
+# vim:ft=mbd

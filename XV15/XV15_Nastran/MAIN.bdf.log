@@ -1,0 +1,75 @@
+Initialise IFPStarServices - success
+Messages are being generated while reading the input file: C:\Users\Matte\Desktop\Nastran\MAIN_22223536.bdf
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 255
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 262
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 266
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 273
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 277
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 283
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 287
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+WARNING:  *** USER WARNING MESSAGE 9994 (BULKIN)
+     Line 292
+     User information:  A maximum of 80 characters will be used for fixed field format.
+
+
+
+                                        M O D E L   S U M M A R Y          BULK
+                                   ENTRY NAME        NUMBER OF ENTRIES
+                                   ----------        -----------------
+                                       CAERO1                        4
+                                         CBAR                        2
+                                        CBEAM                       12
+                                       CELAS2                        2
+                                       CMASS4                        3
+                                        CONM2                       27
+                                       CORD2R                        3
+                                        EIGRL                        1
+                                         GRID                       44
+                                         MAT1                        2
+                                          MPC                        3
+                                       MPCADD                        1
+                                       PAERO1                        1
+                                        PARAM                        8
+                                         PBAR                        1
+                                        PBEAM                        1
+                                       PLOTEL                       42
+                                        RBAR1                        4
+                                         RBE1                        1
+                                         RBE2                       23
+                                         SET1                        4
+                                          SPC                        4
+                                      SPLINE1                        4
+                                       SPOINT                        3
+
+
+Creating Nastran Database using IFPStar SCA Service: Success
+

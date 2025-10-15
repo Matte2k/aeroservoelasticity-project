@@ -1,0 +1,74 @@
+$ NASTRAN Input
+$ Modal analysis of Goland Wing
+$ Author Giuseppe Quaranta <Giuseppe.quaranta@polimi.it>
+$
+$ =======================================================
+
+$ Executive Control Deck
+SOL 145
+CEND
+
+$ Case Control Deck
+ECHO = NONE
+DISPLACEMENT = ALL
+SPC = 1
+METHOD = 1
+WEIGHTCHECK=YES
+FMETHOD = 40
+BEGIN BULK
+
+
+$ Bulk Data Section
+$ Define beam material properties (dummy material)
+MAT1, 1, 1., 1., , 0., 
+
+$ Define beam cross-section properties
+PBAR, 1, 1,1e8,9.77e7,9.77e6,0.99e6
+
+INCLUDE 'Goland_Grid_Base.bdf'
+
+$ Define boundary conditions (fix node 1 for a cantilever)
+SPC1, 1, 123456, 1
+
+$ Request for modal analysis (up to 6 modes)
+EIGR, 1,MGIV,,,,10
+
+$ Aerodynamic coordinate system flow in the positive x direction
+CORD2R, 1, , 0., 0., 0., 0., 0., 1.,
+      , 0., -1., 1.
+
+$ Aerodynamic properties
+AERO, 1, , 1.8280, 1.225, 1, 0
+
+$ Aerodynamic panel method
+CAERO1, 1001, 1001, , 20, 8,  ,  , 1
+      ,0.0000,0.6036, 0., 1.8280, 6.0960,0.6036, 0., 1.8280
+
+PAERO1, 1001    
+
+$AEFACT, 1, .0, .09, .276, .454, .636, .74, .826,
+$      ,.90, .974, 1.0
+
+$ Some aerodynamic propriety definition
+AEFACT, 2, 0.0, 1.0, -0.165, 0.041, -0.335, 0.320    
+
+SPLINE1, 100, 1001, 1001, 1160, 10,
+
+SET1, 10, 1, THRU, 31, 1001, THRU, 1031, 2001
+    , THRU, 2031
+
+$ Set the reduced frequency
+MKAERO1, 0.0  
+       ,0.001, 0.02, 0.04, 0.06, 0.08, 0.10, 0.12, 0.20
+
+MKAERO1, 0.0  
+       ,0.5, 1.00, 1.5, 2.5, 4.0, 0.0005, 0.00025, 0.000125
+
+
+FLUTTER, 40, PK, 1, 2, 4, L, 3
+FLFACT, 1, 1.
+FLFACT, 2, 0.
+FLFACT, 4, 10., THRU, 250., 240
+
+
+ENDDATA

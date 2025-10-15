@@ -1,0 +1,7 @@
+
+comp_name = Wing_right
+geo_file  = wing_right.in
+ref_tag   = WingRef
+
+file_name = geo_input.h5 
+

@@ -1,0 +1,53 @@
+mesh_file_type = parametric
+el_type = p
+
+!> === coupled with external structural solver (T/F) ===
+coupled       = T
+coupling_type = rbf
+coupling_node_file = coupling_nodes.in 
+coupling_node_orientation = (/0.0,1.0,0.0, -1.0,0.0,0.0, 0.0,0.0,1.0/)
+
+nelem_chord = 20
+type_chord = cosine   
+starting_point = (/0., 0.7149592, 0./)
+reference_chord_fraction = 0.50
+
+n_hinges = 1
+hinge = {
+  hinge_Tag = Aileron_right
+  hinge_nodes_input = parametric        ! or from_file
+  node_1 = (/ 0.40005, 2.010054, 0./)   ! In the local ref.frame
+  node_2 = (/ 0.40005, 4.406036, 0./)
+  n_nodes = 2
+  
+  hinge_ref_dir = (/ 1.0, 0.0, 0.0 /)
+  hinge_offset  = 0.02
+  hinge_spanwise_blending = 0.001
+  hinge_merge_tol = 0.15
+  hinge_adaptive_mesh = T
+
+  hinge_rotation_input = coupling
+  hinge_rotation_coupling = {
+    coupling_node_subset = range
+    coupling_node_first = 8
+    coupling_node_last  = 12
+  }
+}
+
+! First section
+chord = 1.6002
+twist = 0
+airfoil = NACA0012
+
+! First region
+span = 3.6909
+sweep = 0
+dihed = 0
+nelem_span = 20
+type_span = uniform
+
+! Second section
+chord = 1.6002
+twist = 0
+airfoil = NACA0012
+

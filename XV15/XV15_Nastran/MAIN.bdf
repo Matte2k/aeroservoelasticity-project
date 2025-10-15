@@ -1,0 +1,38 @@
+
+SOL 103
+CEND
+
+LINE       = 9999999
+ECHO       = NONE
+DISP(PLOT) = ALL
+
+MPC = 9000
+SPC = 101
+METHOD = 400
+
+BEGIN BULK
+
+PARAM     GRDPNT       0
+PARAM    AUTOSPC      NO
+PARAM       POST      -2
+PARAM    OUGCORD   BASIC
+PARAM    OMACHPR     YES
+PARAM    POSTEXT     YES
+PARAM    OPPHIPA       1
+PARAM   GUSTAERO      -1
+
+SPC          101    1001  123456      0.
+SPC          101  100100              0. 
+SPC          101  100200              0. 
+SPC          101  100300              0.
+
+MPCADD      9000    8000
+
+EIGRL        400     -1    100.                                   MASS
+
+INCLUDE 'LAB_wing_v01.bdf'
+INCLUDE 'LAB_swashplate_v01.bdf'
+INCLUDE 'LAB_nacelle_v01.bdf'
+INCLUDE 'LAB_aerodynamics_v01.bdf'
+
+ENDDATA

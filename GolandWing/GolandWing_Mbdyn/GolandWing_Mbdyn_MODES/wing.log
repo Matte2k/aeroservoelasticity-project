@@ -1,0 +1,185 @@
+output frequency: 1
+structural node: 0 0 0 0 phi 0 0 0
+structural node: 1 0 0.762 0 phi 0 0 0
+structural node: 2 0 1.524 0 phi 0 0 0
+structural node: 3 0 2.286 0 phi 0 0 0
+structural node: 4 0 3.048 0 phi 0 0 0
+structural node: 5 0 3.81 0 phi 0 0 0
+structural node: 6 0 4.572 0 phi 0 0 0
+structural node: 7 0 5.334 0 phi 0 0 0
+structural node: 8 0 6.096 0 phi 0 0 0
+body: 0 0 13.6093 0.1829 0.1905 0 0.658514 -0.474182 0 -0.474182 3.29448 0 0 0 1.11378
+body: 1 1 27.2186 0.1829 0 0 1.31703 0 0 0 6.58895 0 0 0 2.22756
+body: 2 2 27.2186 0.1829 0 0 1.31703 0 0 0 6.58895 0 0 0 2.22756
+beam3: 1 0 0 0 0 1 0 0 0 2 0 0 0
+body: 3 3 27.2186 0.1829 0 0 1.31703 0 0 0 6.58895 0 0 0 2.22756
+body: 4 4 27.2186 0.1829 0 0 1.31703 0 0 0 6.58895 0 0 0 2.22756
+beam3: 2 2 0 0 0 3 0 0 0 4 0 0 0
+body: 5 5 27.2186 0.1829 0 0 1.31703 0 0 0 6.58895 0 0 0 2.22756
+body: 6 6 27.2186 0.1829 0 0 1.31703 0 0 0 6.58895 0 0 0 2.22756
+beam3: 3 4 0 0 0 5 0 0 0 6 0 0 0
+body: 7 7 27.2186 0.1829 0 0 1.31703 0 0 0 6.58895 0 0 0 2.22756
+body: 8 8 13.6093 0.1829 -0.1905 0 0.658514 0.474182 0 0.474182 3.29448 0 0 0 1.11378
+beam3: 4 6 0 0 0 7 0 0 0 8 0 0 0
+clamp: 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 1
+struct node dofs: 0 12 24 36 48 60 72 84 96
+struct node eqs: 6 18 30 42 54 66 78 90 102
+struct node momentum dofs: 6 18 30 42 54 66 78 90 102
+struct node momentum eqs: 0 12 24 36 48 60 72 84 96
+struct displacement node dofs: 0 12 24 36 48 60 72 84 96
+struct displacement node eqs: 6 18 30 42 54 66 78 90 102
+struct displacement node momentum dofs: 6 18 30 42 54 66 78 90 102
+struct displacement node momentum eqs: 0 12 24 36 48 60 72 84 96
+struct node labels: 0 1 2 3 4 5 6 7 8
+struct displacement node labels: 0 1 2 3 4 5 6 7 8
+Symbol table:
+  real CA_location = 25.
+  real CG_location = 43.
+  real Chord = 1.829
+  real EA = 1e+10.
+  real EA_location = 33.
+  real EJx = 9.77e+06
+  real EJz = 9.77e+07
+  const bool FALSE = 0
+  real GAy = 1e+10.
+  real GAz = 1e+10.
+  real GJ = 988000.
+  const integer GROUND = 0
+  const integer INT_MAX = 2147483647
+  const integer INT_MIN = -2147483648
+  real L = 6.096
+  real M = 217.749
+  integer Nel = 4
+  real Off_CA = -0.14632
+  real Off_CG = 0.1829
+  const integer RAND_MAX = 2147483647
+  const real REAL_MAX = 1.79769e+308
+  const real REAL_MIN = 2.22507e-308
+  integer Step = 0
+  const bool TRUE = 1
+  real Time = 0.
+  real TimeStep = 0.
+  real Var = 0.
+  integer curr_elem = 4
+  real dL = 1.524
+  const real deg2rad = 0.0174533
+  const real dt = 0.001
+  const real e = 2.71828
+  const real ft2m = 0.3048
+  const real in2m = 0.0254
+  const real in2mm = 25.4
+  real j = 7.452
+  const real kg2lb = 2.20462
+  const real kg2slug = 0.0685218
+  const real lb2kg = 0.453592
+  real m = 35.72
+  const real m2ft = 3.28084
+  const real m2in = 39.3701
+  const real mm2in = 0.0393701
+  const integer naca0012 = 1
+  const real pi = 3.14159
+  const real rad2deg = 57.2958
+  const real slug2kg = 14.5939
+  const real t_end = 2.
+  const real t_start = 0.
+Environment:
+  SHELL=/bin/bash
+  SESSION_MANAGER=local/MatteoLaptop:@/tmp/.ICE-unix/2446,unix/MatteoLaptop:/tmp/.ICE-unix/2446
+  WM_COMPILER=Gcc
+  FOAM_SETTINGS=source
+  QT_ACCESSIBILITY=1
+  COLORTERM=truecolor
+  XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg
+  SU2_RUN=/home/matteo/CFD/su2-master/SU2_Harrier/bin
+  XDG_MENU_PREFIX=gnome-
+  GNOME_DESKTOP_SESSION_ID=this-is-deprecated
+  CGAL_ARCH_PATH=/usr/lib/openfoam/openfoam2406/ThirdParty/platforms/linux64Gcc/cgal-system
+  FOAM_MPI=sys-openmpi
+  LC_ADDRESS=it_IT.UTF-8
+  GNOME_SHELL_SESSION_MODE=ubuntu
+  LC_NAME=it_IT.UTF-8
+  SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+  WM_PRECISION_OPTION=DP
+  WM_PROJECT_USER_DIR=/home/matteo/OpenFOAM/matteo-v2406
+  MEMORY_PRESSURE_WRITE=c29tZSAyMDAwMDAgMjAwMDAwMAA=
+  WM_MPLIB=SYSTEMOPENMPI
+  XMODIFIERS=@im=ibus
+  DESKTOP_SESSION=ubuntu
+  LC_MONETARY=it_IT.UTF-8
+  FOAM_RUN=/home/matteo/OpenFOAM/matteo-v2406/run
+  GTK_MODULES=gail:atk-bridge
+  DBUS_STARTER_BUS_TYPE=session
+  PWD=/home/matteo/Desktop/GolandWing_Mbdyn_MODES
+  LOGNAME=matteo
+  XDG_SESSION_DESKTOP=ubuntu
+  XDG_SESSION_TYPE=wayland
+  WM_OPTIONS=linux64GccDPInt32Opt
+  WM_ARCH=linux64
+  SYSTEMD_EXEC_PID=2446
+  FFTW_ARCH_PATH=/usr/lib/openfoam/openfoam2406/ThirdParty/platforms/linux64Gcc/fftw-system
+  XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.4WB412
+  FOAM_TUTORIALS=/usr/lib/openfoam/openfoam2406/tutorials
+  WM_LABEL_SIZE=32
+  WM_PROJECT=OpenFOAM
+  FOAM_APPBIN=/usr/lib/openfoam/openfoam2406/platforms/linux64GccDPInt32Opt/bin
+  WM_THIRD_PARTY_DIR=/usr/lib/openfoam/openfoam2406/ThirdParty
+  HOME=/home/matteo
+  USERNAME=matteo
+  IM_CONFIG_PHASE=1
+  LC_PAPER=it_IT.UTF-8
+  LANG=en_US.UTF-8
+  WM_LABEL_OPTION=Int32
+  LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:
+  XDG_CURRENT_DESKTOP=ubuntu:GNOME
+  MEMORY_PRESSURE_WATCH=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\x2dsession\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure
+  FOAM_LIBBIN=/usr/lib/openfoam/openfoam2406/platforms/linux64GccDPInt32Opt/lib
+  VTE_VERSION=7600
+  WAYLAND_DISPLAY=wayland-0
+  GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/71a84cae_1e23_4e2a_a0bd_08d1307c4cd2
+  FOAM_ETC=/usr/lib/openfoam/openfoam2406/etc
+  FOAM_UTILITIES=/usr/lib/openfoam/openfoam2406/applications/utilities
+  FOAM_SITE_LIBBIN=/usr/lib/openfoam/openfoam2406/site/2406/platforms/linux64GccDPInt32Opt/lib
+  GNOME_SETUP_DISPLAY=:1
+  WM_PROJECT_VERSION=v2406
+  LESSCLOSE=/usr/bin/lesspipe %s %s
+  XDG_SESSION_CLASS=user
+  WM_DIR=/usr/lib/openfoam/openfoam2406/wmake
+  PYTHONPATH=/home/matteo/CFD/DUST/dust/utils/adapter::/home/matteo/CFD/su2-master/SU2_Harrier/bin
+  TERM=xterm-256color
+  LC_IDENTIFICATION=it_IT.UTF-8
+  ADIOS2_ARCH_PATH=/usr/lib/openfoam/openfoam2406/ThirdParty/platforms/linux64Gcc/ADIOS2-2.10.1
+  FOAM_SITE_APPBIN=/usr/lib/openfoam/openfoam2406/site/2406/platforms/linux64GccDPInt32Opt/bin
+  LESSOPEN=| /usr/bin/lesspipe %s
+  USER=matteo
+  MPI_ARCH_PATH=/usr/lib/x86_64-linux-gnu/openmpi
+  GNOME_TERMINAL_SERVICE=:1.761
+  FOAM_SRC=/usr/lib/openfoam/openfoam2406/src
+  SCOTCH_ARCH_PATH=/usr/lib/openfoam/openfoam2406/ThirdParty/platforms/linux64GccDPInt32/scotch-system
+  DISPLAY=:0
+  BOOST_ARCH_PATH=/usr/lib/openfoam/openfoam2406/ThirdParty/platforms/linux64Gcc/boost-system
+  SHLVL=1
+  GSM_SKIP_SSH_AGENT_WORKAROUND=true
+  LC_TELEPHONE=it_IT.UTF-8
+  FOAM_USER_LIBBIN=/home/matteo/OpenFOAM/matteo-v2406/platforms/linux64GccDPInt32Opt/lib
+  QT_IM_MODULE=ibus
+  LC_MEASUREMENT=it_IT.UTF-8
+  DBUS_STARTER_ADDRESS=unix:path=/run/user/1000/bus,guid=8898b81890ab6f3afe1ef6f767bd9b65
+  FOAM_APP=/usr/lib/openfoam/openfoam2406/applications
+  FOAM_API=2406
+  LD_LIBRARY_PATH=/home/matteo/OpenFOAM/matteo-v2406/platforms/linux64GccDPInt32Opt/lib:/usr/lib/openfoam/openfoam2406/site/2406/platforms/linux64GccDPInt32Opt/lib:/usr/lib/openfoam/openfoam2406/platforms/linux64GccDPInt32Opt/lib/sys-openmpi:/usr/lib/openfoam/openfoam2406/platforms/linux64GccDPInt32Opt/lib:/usr/lib/x86_64-linux-gnu/openmpi/lib:/usr/lib/openfoam/openfoam2406/platforms/linux64GccDPInt32Opt/lib/dummy
+  XDG_RUNTIME_DIR=/run/user/1000
+  WM_COMPILE_OPTION=Opt
+  DEBUGINFOD_URLS=https://debuginfod.ubuntu.com 
+  LC_TIME=it_IT.UTF-8
+  FOAM_SOLVERS=/usr/lib/openfoam/openfoam2406/applications/solvers
+  WM_PROJECT_DIR=/usr/lib/openfoam/openfoam2406
+  WM_COMPILER_TYPE=system
+  XDG_DATA_DIRS=/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop
+  FOAM_USER_APPBIN=/home/matteo/OpenFOAM/matteo-v2406/platforms/linux64GccDPInt32Opt/bin
+  PATH=/usr/local/mbdyn/bin:/usr/lib/x86_64-linux-gnu/openmpi/bin:/home/matteo/OpenFOAM/matteo-v2406/platforms/linux64GccDPInt32Opt/bin:/usr/lib/openfoam/openfoam2406/site/2406/platforms/linux64GccDPInt32Opt/bin:/usr/lib/openfoam/openfoam2406/platforms/linux64GccDPInt32Opt/bin:/usr/lib/openfoam/openfoam2406/bin:/usr/lib/openfoam/openfoam2406/wmake:/home/matteo/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/gmsh-4.13.1/:/home/matteo/CFD/su2-master/SU2_Harrier/bin
+  GDMSESSION=ubuntu
+  WM_COMPILER_LIB_ARCH=64
+  SU2_HOME=/home/matteo/CFD/su2-master/SU2
+  DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus,guid=8898b81890ab6f3afe1ef6f767bd9b65
+  LC_NUMERIC=it_IT.UTF-8
+  _=/usr/local/mbdyn/bin/mbdyn

@@ -1,0 +1,14 @@
+THE FLAP IS WORKING CORRECTLY HERE
+
+BUT....
+The node rotates around itself during the rigid motion
+(i think is problematic when transpose to a full 3D body)
+=> NEED TO UNDERSTAND HOW TO FIX
+	maybe just use two joint ???
+
+
+OTHER ISSUE...
+The stiff result don't match
+Maybe because in the nastran model the stiffness is put only on one of the two actuator
+... so the model is slightly different
+ASK TO PROFESSOR!!!

@@ -1,0 +1,18 @@
+basename =     Postpro/flutter_145_
+data_basename = Output/flutter_145_
+
+analysis = {
+  name = vl
+  type = Viz
+
+  format = vtk !tecplot
+
+  start_res = 1
+  end_res = 1162
+  step_res = 2
+  wake = T
+  separate_wake = T
+  variable = Velocity
+  variable = Vorticity
+  variable = Pressure
+}

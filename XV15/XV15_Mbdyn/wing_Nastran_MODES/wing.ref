@@ -1,0 +1,29 @@
+# === reference frame ===========================================
+reference: GROUND,
+  reference, global, null,
+  reference, global, eye,
+  reference, global, null,
+  reference, global, null;
+
+reference: CENTRAL,
+  reference, global, null,
+  reference, global, 
+    1,  0,     1,    0,
+    2, -1,     0,    0,
+  reference, global, null,
+  reference, global, null;
+
+reference: GROUND + RIGHT,
+  reference, GROUND, null,
+  reference, GROUND, 
+    1,   sin(lambda),                                      cos(delta)*cos(lambda),                                    cos(lambda)*sin(delta),
+    2,  -cos(lambda)*cos(theta),   cos(delta)*cos(theta)*sin(lambda) - sin(delta)*sin(theta), cos(delta)*sin(theta) + sin(delta)*cos(theta)*sin(lambda),
+  reference, GROUND, null,
+  reference, GROUND, null;
+
+# nacelle right
+reference: GROUND + NACELLE,
+    reference, GROUND + RIGHT, FLAP_outboard + GAP_nacelle, 0, 0,
+    reference, GROUND, eye,
+    reference, GROUND, null,
+    reference, GROUND, null;  

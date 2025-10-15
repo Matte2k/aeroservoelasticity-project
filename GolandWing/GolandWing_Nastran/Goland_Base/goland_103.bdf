@@ -1,0 +1,38 @@
+$ NASTRAN Input
+$ Modal analysis of Goland Wing
+$ Author Giuseppe Quaranta <Giuseppe.quaranta@polimi.it>
+$
+$ =======================================================
+
+$ Executive Control Deck
+SOL 103
+CEND
+
+$ Case Control Deck
+ECHO = NONE
+DISPLACEMENT = ALL
+SPC = 1
+METHOD = 1
+WEIGHTCHECK=YES
+
+BEGIN BULK
+
+
+$ Bulk Data Section
+$ Define beam material properties (dummy material)
+MAT1, 1, 1., 1., , 0., 
+
+$ Define beam cross-section properties
+PBAR, 1, 1,1e8,9.77e7,9.77e6,0.99e6
+
+INCLUDE 'Goland_Grid_Base.bdf'
+
+$ Define boundary conditions (fix node 1 for a cantilever)
+SPC1, 1, 123456, 1
+
+$ Request for modal analysis (up to 6 modes)
+EIGR, 1,MGIV,,,,5
+,MAX
+
+
+ENDDATA

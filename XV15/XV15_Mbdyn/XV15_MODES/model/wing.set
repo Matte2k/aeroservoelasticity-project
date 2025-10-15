@@ -1,0 +1,62 @@
+# === time variables ============================================
+set: const real dt      = 0.00100; 
+set: const real t_end   = 2.00000; 
+set: const real t_start = 0.00000;
+
+
+# === model variables ===========================================
+set: const integer GROUND  = 0;
+set: const integer CENTRAL = 10;
+set: const integer RIGHT   = 20;
+set: const integer FLAP    = 200;
+set: const integer NACELLE = 300;
+#set: const real delta  = 0*deg2rad;         # dihedral
+#set: const real lambda = 0*deg2rad;      # sweep
+#set: const real theta  = 0*deg2rad;         # twist 
+
+set: const real delta  = 2*deg2rad;         # dihedral
+set: const real lambda = -6.5*deg2rad;      # sweep
+set: const real theta  = 3*deg2rad;         # twist 
+
+set: const real GAP_wing    = 0.7149;
+set: const real GAP_nacelle = 0.5308;
+
+
+# === wing variables ===========================================
+set: const real Chord       = 1.6002;             # chord length             [m]
+set: const real WING_L      = 3.691084;           # aerobeam span length     [m]
+set: const real WING_m      = 35.0255;            # mass elem value NASTRAN  [kg]
+set: const real WING_off_M  = 0.8001;             # mass elem offset NASTRAN [m]
+set: const real WING_EA     = 6.65e+7;            # axial stiffness
+set: const real WING_GAy    = 6.65e+7;            # shear stiffness
+set: const real WING_GAz    = 6.65e+7;            # shear stiffness
+set: const real WING_GJ     = 1.06e+7;            # torsional stiffenss
+set: const real WING_EJy    = 8.03e+6;            # beam bending stiffness   
+set: const real WING_EJz    = 2.90e+7;            # chord bending stiffness  
+set: const real CA_location = 25;                 # aero center location     [%]
+set: const real EA_location = 50;                 # elastic axis location    [%]
+set: const real CG_location = 50;                 # gravity center location  [%]
+set: const real WING_Off_CA = (CA_location-EA_location)*Chord/100;
+
+
+# === flap variables ===========================================
+set: const real FLAP_location = 75;               # hinge location on chord  [%]
+set: const real FLAP_inboard  = 2.010054;         # start span location      [m]
+set: const real FLAP_outboard = 4.406036;         # end span location        [m]
+set: const real FLAP_m     = 17.51275;            # flap mass elem NASTRAN   [kg]
+set: const real FLAP_KactX = 1.e+4;
+
+# === nacelle variables ===========================================
+set: const real NACELLE_M     = 253.2326;         # total mass               [kg]
+set: const real NACELLE_front = 1.2014;           # nacelle length           [m]
+set: const real NACELLE_back  = 1.1330;           # nacelle length           [m]
+set: const real NACELLE_L     = NACELLE_front - NACELLE_back;
+set: const real NACELLE_EA    = 6.65e+7;          # axial stiffness
+set: const real NACELLE_GAy   = 6.65e+7;          # shear stiffness
+set: const real NACELLE_GAz   = 6.65e+7;          # shear stiffness
+set: const real NACELLE_GJ    = 2.87e+6;          # torsional stiffenss
+set: const real NACELLE_EJx   = 2.87e+6;          # beam bending stiffness   
+set: const real NACELLE_EJz   = 2.87e+6;          # chord bending stiffness  
+set: const real NACELLE_KactZ = 1.498e+7;
+set: const real NACELLE_KactX = 1.695e+7;
+

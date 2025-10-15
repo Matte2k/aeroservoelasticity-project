@@ -1,0 +1,684 @@
+1
+ 
+ 
+ 
+ 
+                      Warning: This computer program is protected by copyright law and international treaties.       
+                  Unauthorized use, reproduction or distribution of this computer program, or any portion of it, may 
+                                          result in severe civil and criminal penalties.                             
+                         Copyright (C) 2024 Hexagon AB and/or its subsidiaries. All rights reserved.                 
+ 
+ 
+                                              * * * * * * * * * * * * * * * * * * * *
+                                              * * * * * * * * * * * * * * * * * * * *
+                                              * *                                 * *
+                                              * *           Hexagon AB            * *
+                                              * *                                 * *
+                                              * *                                 * *
+                                              * *      M S C   N a s t r a n      * *
+                                              * *                                 * *
+                                              * *  S T U D E N T   E D I T I O N  * *
+                                              * *                                 * *
+                                              * *     Version 2024.1-CL942729     * *
+                                              * *                                 * *
+                                              * *                                 * *
+                                              * *                                 * *
+                                              * *          MAY 13, 2024           * *
+                                              * *                                 * *
+                                              * *              Intel              * *
+                                              * *MODEL Intel(R) Core(TM) i7-8750H * *
+                                              * *    Windows 10 Home 6.2 9200     * *
+                                              * *        Compiled for 8664        * *
+                                              * *                                 * *
+                                              * * * * * * * * * * * * * * * * * * * *
+                                              * * * * * * * * * * * * * * * * * * * *
+
+ 
+ 
+                                                 This Student Edition version is  
+                                                    valid until MAY  8, 2026.     
+ 
+ 
+                  This program is being distributed as part of the Hexagon AB Student Edition. Use of this program   
+                     or its results at a commercial installation, for commercial purposes, or for production work    
+                                             I S   S T R I C T L Y  P R O H I B I T E D.                             
+                  ==================================== FOR EDUCATIONAL USE ONLY =====================================
+ 
+ 
+1News file
+  
+               Welcome to MSC Nastran 2024.1
+  
+   MSC Nastran brings powerful new features and enhancements for engineering
+   solutions in several releases through the year. Key enhancements in
+   Version 2024.1 are summarized below. Addtional details can be found in
+   the MSC Nastran Version 2024.1 Release Guide.
+  
+     MSC Nastran 2024.1 Features and Enhancements
+  
+     High Performance Computing
+     - Reduced runtime for linear statics with large number of load cases,
+       particularly when MAXMIN is requested (PARAM,PRTMAXIM)
+     - New DOMAINSOLVER option: STATRED
+       - Uses Automatic Multi-level Static Reduction to compute A-set
+         (boundary) static reduction
+       - Available for External Superelements and External Modules in
+         static analysis
+     - MUMPS solver out-of-core capability available for large models
+     - MUMPS solver DMP capability integrated into Lanczos - both normal modes
+       and buckling
+     - Faster Coupled Modes method
+       - Available in SOLs 103, 111 and 200
+       - Also available for External Superelement analysis
+  
+     High Performance SOL 400 (NLPERF)
+     - MUMPS solver added with both SMP and DMP parallel scalability
+     - SMP scalability up to 32 threads
+     - New Convergence monitor for job monitoring during analysis
+     - Contact support enabled with the Arc-Length Method
+  
+     Rotordynamics
+     - SOL 128 post processing improvements to output iterative outputs for
+       displacements and nonlinear load in CSV format. Provide outputs for
+       selected frequencies of interest.
+  
+     HDF5 Module output control
+     - Module model data and results may be optionally appended to an existing
+       HDF5 file for results grouping
+     - MDSET Case Control command provides a means to select specific modules
+       for data recovery when there are duplicate element or grid IDs across
+       modules
+  
+     NVH
+     - Single-step Transfer Path Analysis (TPA) in SOL 111 for Simplified
+       Estimation and Ranking of Noise and Vibration contributions via the
+       different Transmission Paths in a Structure or Structure-Cavity System
+     - Reduced disk space requirements and faster solution time for models
+       with poroelastic materials (PEM)
+1    - PEAKOUT capability extended for Equivalent Radiated Power (ERP) at
+       peak frequencies.
+     - Modeling of glue lines in linear solutions using cohesive elements
+  
+     ADAMS MNF Enhancement
+     - Fluid modes at acoustic grids can now be included in the MNF to
+       facilitate the recovery of acoustic pressure directly in Adams
+     - Rotordynamic effects can now be included in the MNF to allow Adams to
+       capture rotordynamic effects
+  
+     Documentation
+     - The complete documentation set is provided in a separate installer and
+       when installed is available at: MSC_DOC_DIR/doc/pdf_nastran directory,
+       where MSC_DOC_DIR is the directory where documentation was installed.
+       This help set includes cross references between documents, and links to
+       how-to videos, and example files
+  
+     Individual MSC Nastran documents are available for download from the
+       Simcompanion Website at:
+       http://simcompanion.hexagon.com/
+  
+     The documentation set includes the following:
+  
+         1.  MSC Nastran 2024.1 Installation and Operations Guide
+         2.  MSC Nastran 2024.1 Quick Reference Guide
+         3.  MSC Nastran 2024.1 Release Guide
+         4.  MSC Nastran 2024.1 Linear Statics Analysis User's Guide
+         5.  MSC Nastran 2024.1 Dynamic Analysis User's Guide
+         6.  MSC Nastran 2024.1 Superelements User's Guide
+         7.  MSC Nastran 2024.1 Rotordynamics User's Guide
+         8.  MSC Nastran 2024.1 Demonstration Problems Manual
+         9.  MSC Nastran 2024.1 Nastran Embedded Fatigue User's Guide
+        10.  MSC Nastran 2024.1 Design Sensitivity and Optimization
+        11.  MSC Nastran 2024.1 Nonlinear User's Guide SOL 400
+        12.  MSC Nastran 2024.1 DMAP Programmer's Guide
+        13.  MSC Nastran 2024.1 High Performance Computing User's Guide
+        14.  MSC Nastran 2024.1 New Verification Manual
+        15.  MSC Nastran 2024.1 DEMATD Guide
+        16.  MSC Nastran 2024.1 Explicit Nonlinear (SOL 700) User's Guide
+        17.  MSC Nastran 2024.1 ACMS User's Guide
+  
+   Please refer to  MSC_DOC_DIR/doc/pdf_nastran/nastran_library.pdf
+   for the complete document set:
+  
+  
+   Additional information about the release can be found at the MSC Nastran
+   Product Support page: http://simcompanion.hexagon.com
+  
+   The support page provides links to these valuable information:
+      * A searchable Knowledge Base containing examples and answers to thousands
+1       of frequently asked questions written by MSC Software subject-matter
+        experts.
+      * Peer-to-peer Discussion Forums enabling you to post questions for your
+        MSC Software products and receive answers from other users worldwide.
+      * A list of known issues with the product and any workarounds.
+      * Instructions on how to contact technical support
+      * A mechanism for sending us product feedback or enhancement requests.
+      * Hardware and software requirements.
+      * Examples and Tutorials
+      * and much more.
+  
+   For information on training, please visit our Training web site
+  
+      https://hexagon.com/support-success/manufacturing-intelligence/
+      design-engineering-support/training-materials
+  
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     1
+                                                                                                                                    
+0        N A S T R A N    F I L E    A N D    S Y S T E M    P A R A M E T E R    E C H O                                           
+0                                                                                                                                   
+                                                                                                                                    
+                                                                                                                                    
+     NASTRAN BUFFSIZE=8193 $(C:/PROGRAM FILES/MSC.SOFTWARE/NAPA_SE/20241/NASTRAN/CONF
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     2
+                                                                                                                                    
+0        N A S T R A N    E X E C U T I V E    C O N T R O L    E C H O                                                             
+0                                                                                                                                   
+                                                                                                                                    
+                                                                                                                                    
+     SOL 103                                                                                 
+     CEND                                                                                    
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     3
+                                                                                                                                    
+0                                                                                                                                   
+0                                        C A S E    C O N T R O L    E C H O                                                        
+                 COMMAND                                                                                                            
+                 COUNT                                                                                                              
+                  1                                                                                              
+                  2      ECHO       = NONE                                                                       
+                  3      DISPLACEMENT = ALL                                                                      
+                  4                                                                                              
+                  5                                                                                              
+                  6      SPC = 101                                                                               
+                  7      METHOD = 1                                                                              
+                  8      WEIGHTCHECK=YES                                                                         
+                  9                                                                                              
+                 10      BEGIN BULK                                                                              
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     4
+                                                                                                                                    
+0                                                                                                                                   
+                                              I N P U T   B U L K   D A T A   E C H O                                               
+                 ENTRY                                                                                                              
+                 COUNT        .   1  ..   2  ..   3  ..   4  ..   5  ..   6  ..   7  ..   8  ..   9  ..  10  .                      
+                              $INCLUDE "D:\MEGAsync\Aeroservoelasticity\ASE_Project\XV15_Nastran\Simplified\LAB_wing_v01.bdf"
+                              $END OF INCLUDE "D:\MEGAsync\Aeroservoelasticity\ASE_Project\XV15_Nastran\Simplified\LAB_wing_v01.bdf"
+                              $INCLUDE "D:\MEGAsync\Aeroservoelasticity\ASE_Project\XV15_Nastran\Simplified\LAB_nacelle_v01.bdf"
+                              $END OF INCLUDE "D:\MEGAsync\Aeroservoelasticity\ASE_Project\XV15_Nastran\Simplified\LAB_nacelle_v01.bdf"
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     5
+                                                                                                                                    
+0                                                                                                                                   
+                                        M O D E L   S U M M A R Y          BULK = 0
+                                   ENTRY NAME        NUMBER OF ENTRIES
+                                   ----------        -----------------
+                                         CBAR                        2
+                                        CBEAM                       12
+                                        CONM2                       27
+                                       CORD2R                        3
+                                         EIGR                        1
+                                         GRID                       37
+                                         MAT1                        2
+                                         PBAR                        1
+                                        PBEAM                        1
+                                       PLOTEL                       36
+                                         RBE2                       23
+                                          SPC                        1
+
+ ^^^     
+ ^^^ >>> IFP OPERATIONS COMPLETE <<< 
+ ^^^     
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     6
+                                                                                                                                    
+0                                                                                                                                   
+ *** USER INFORMATION MESSAGE 7310 (VECPRN)
+     ORIGIN OF SUPERELEMENT OR MODULE BASIC COORDINATE SYSTEM WILL BE USED AS REFERENCE LOCATION.
+     RESULTANTS ABOUT ORIGIN OF SUPERELEMENT OR MODULE BASIC COORDINATE SYSTEM IN SUPERELEMENT OR MODULE
+     BASIC SYSTEM COORDINATES.
+0                                                  OLOAD    RESULTANT       
+  SUBCASE/    LOAD
+  DAREA ID    TYPE       T1            T2            T3            R1            R2            R3
+0        1     FX    0.000000E+00     ----          ----          ----       0.000000E+00  0.000000E+00                             
+               FY       ----       0.000000E+00     ----       0.000000E+00     ----       0.000000E+00                             
+               FZ       ----          ----       0.000000E+00  0.000000E+00  0.000000E+00     ----                                  
+               MX       ----          ----          ----       0.000000E+00     ----          ----                                  
+               MY       ----          ----          ----          ----       0.000000E+00     ----                                  
+               MZ       ----          ----          ----          ----          ----       0.000000E+00                             
+             TOTALS  0.000000E+00  0.000000E+00  0.000000E+00  0.000000E+00  0.000000E+00  0.000000E+00
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     7
+                                                                                                                                    
+0                                                                                                                                   
+                                           O U T P U T   F R O M   W E I G H T   C H E C K
+0                                                     DEGREES OF FREEDOM SET = G       
+0                                                     REFERENCE POINT =        0
+                                                                M O
+                      *  1.076332E+03  2.269555E-17  7.764370E-19  3.023858E-16  1.186376E+02 -3.397337E+03 *
+                      * -1.042451E-14  1.076332E+03  4.025461E-19 -1.186376E+02  6.476644E-15  7.802240E+03 *
+                      * -6.278205E-16  3.847345E-18  1.076332E+03  3.397337E+03 -7.802240E+03 -1.158658E-14 *
+                      *  3.023858E-16 -1.186376E+02  3.397337E+03  1.296945E+04 -2.387423E+04 -8.337064E+02 *
+                      *  1.186376E+02  3.772512E-14 -7.802240E+03 -2.387423E+04  5.728595E+04 -4.523517E+02 *
+                      * -3.397337E+03  7.802240E+03 -2.987698E-14 -8.337064E+02 -4.523517E+02  7.022381E+04 *
+                                                                 S
+                                           *  1.000000E+00  0.000000E+00  0.000000E+00 *
+                                           *  0.000000E+00  1.000000E+00  0.000000E+00 *
+                                           *  0.000000E+00  0.000000E+00  1.000000E+00 *
+                               DIRECTION
+                          MASS AXIS SYSTEM (S)     MASS              X-C.G.        Y-C.G.        Z-C.G.
+                                  X            1.076332E+03      2.809411E-19  3.156403E+00  1.102240E-01
+                                  Y            1.076332E+03      7.248917E+00  6.017330E-18  1.102240E-01
+                                  Z            1.076332E+03      7.248917E+00  3.156403E+00 -1.076488E-17
+                                                                I(S)
+                                           *  2.233012E+03 -7.527874E+02 -2.628792E+01 *
+                                           * -7.527874E+02  7.150891E+02  7.788354E+01 *
+                                           * -2.628792E+01  7.788354E+01  2.942662E+03 *
+                                                                I(Q)
+                                           *  4.024251E+02                             *
+                                           *                2.945381E+03               *
+                                           *                              2.542956E+03 *
+                                                                 Q
+                                           *  3.805231E-01 -3.467333E-07  9.247714E-01 *
+                                           * -9.242080E-01  3.490034E-02  3.802913E-01 *
+                                           * -3.227496E-02 -9.993908E-01  1.328006E-02 *
+
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     8
+                                                                                                                                    
+0                                                                                                                                   
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE     9
+                                                                                                                                    
+0                                                                                                                                   
+0                                                                                                                                   
+                                                                                                                                    
+                                                                                                                                    
+ *** USER INFORMATION MESSAGE 4415 (PRTPRN)
+     THE FOLLOWING A-SET DEGREES OF FREEDOM HAVE EITHER NULL MASSES OR NULL MASSES AND STIFFNESS.
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    10
+                                                                                                                                    
+0                                                                                                                                   
+0                VAXW                                                                                                               
+     POINT           VALUE     POINT           VALUE     POINT           VALUE     POINT           VALUE     POINT           VALUE  
+                                                                                                                                    
+
+ COLUMN           1
+       1009 T1  1.00000E+00      1009 T2  1.00000E+00      1009 T3  1.00000E+00      1009 R1  1.00000E+00      1009 R2  1.00000E+00
+       1009 R3  1.00000E+00   1000007 R1  1.00000E+00   1000007 R2  1.00000E+00   1000007 R3  1.00000E+00   1000008 T1  1.00000E+00
+    1000008 T2  1.00000E+00   1000008 T3  1.00000E+00   1000008 R1  1.00000E+00   1000008 R2  1.00000E+00   1000008 R3  1.00000E+00
+ *** USER INFORMATION MESSAGE 5458 (REIG)
+     MODIFIED GIVENS METHOD IS FORCED BY USER  .
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    11
+                                                                                                                                    
+0                                                                                                                                   
+ 
+                                              R E A L   E I G E N V A L U E S
+   MODE    EXTRACTION      EIGENVALUE            RADIANS             CYCLES            GENERALIZED         GENERALIZED
+    NO.       ORDER                                                                       MASS              STIFFNESS
+        1         1       -4.555649E-11        6.749555E-06        1.074225E-06        1.000000E+00       -4.555649E-11
+        2         2        5.259547E+02        2.293370E+01        3.650012E+00        1.000000E+00        5.259547E+02
+        3         3        1.366833E+03        3.697071E+01        5.884071E+00        1.000000E+00        1.366833E+03
+        4         4        8.041588E+03        8.967490E+01        1.427220E+01        1.000000E+00        8.041588E+03
+        5         5        1.077091E+04        1.037830E+02        1.651757E+01        1.000000E+00        1.077091E+04
+        6         7        3.302178E+04        1.817190E+02        2.892147E+01        1.000000E+00        3.302178E+04
+        7         6        3.966518E+04        1.991612E+02        3.169749E+01        0.0                 0.0
+        8         8        7.138872E+04        2.671867E+02        4.252408E+01        0.0                 0.0
+        9         9        8.376939E+04        2.894294E+02        4.606412E+01        0.0                 0.0
+       10        10        1.722070E+05        4.149783E+02        6.604585E+01        0.0                 0.0
+       11        11        2.810864E+05        5.301758E+02        8.438010E+01        0.0                 0.0
+       12        13        3.500820E+05        5.916772E+02        9.416836E+01        0.0                 0.0
+       13        12        3.671893E+05        6.059615E+02        9.644177E+01        0.0                 0.0
+       14        14        3.936008E+05        6.273761E+02        9.985001E+01        0.0                 0.0
+       15        16        6.308633E+05        7.942690E+02        1.264118E+02        0.0                 0.0
+       16        15        6.411205E+05        8.007000E+02        1.274354E+02        0.0                 0.0
+       17        17        7.704490E+05        8.777523E+02        1.396986E+02        0.0                 0.0
+       18        18        9.164748E+05        9.573269E+02        1.523633E+02        0.0                 0.0
+       19        20        9.215791E+05        9.599891E+02        1.527870E+02        0.0                 0.0
+       20        19        9.607549E+05        9.801810E+02        1.560007E+02        0.0                 0.0
+       21        21        1.229908E+06        1.109012E+03        1.765047E+02        0.0                 0.0
+       22        22        1.239563E+06        1.113357E+03        1.771962E+02        0.0                 0.0
+       23        23        1.406017E+06        1.185756E+03        1.887189E+02        0.0                 0.0
+       24        24        1.626416E+06        1.275310E+03        2.029719E+02        0.0                 0.0
+       25        27        1.642221E+06        1.281492E+03        2.039558E+02        0.0                 0.0
+       26        25        1.695067E+06        1.301947E+03        2.072114E+02        0.0                 0.0
+       27        26        1.882753E+06        1.372134E+03        2.183820E+02        0.0                 0.0
+       28        29        2.043396E+06        1.429474E+03        2.275078E+02        0.0                 0.0
+       29        28        2.229479E+06        1.493144E+03        2.376413E+02        0.0                 0.0
+       30        30        2.436324E+06        1.560873E+03        2.484206E+02        0.0                 0.0
+       31        47        2.667876E+06        1.633363E+03        2.599578E+02        0.0                 0.0
+       32        33        2.728997E+06        1.651968E+03        2.629188E+02        0.0                 0.0
+       33        34        2.895176E+06        1.701522E+03        2.708056E+02        0.0                 0.0
+       34        42        3.274959E+06        1.809685E+03        2.880203E+02        0.0                 0.0
+       35        48        3.424244E+06        1.850471E+03        2.945116E+02        0.0                 0.0
+       36        44        3.549654E+06        1.884052E+03        2.998563E+02        0.0                 0.0
+       37        45        3.608501E+06        1.899606E+03        3.023316E+02        0.0                 0.0
+       38        51        3.725395E+06        1.930128E+03        3.071895E+02        0.0                 0.0
+       39        46        3.742841E+06        1.934642E+03        3.079079E+02        0.0                 0.0
+       40        43        3.945632E+06        1.986362E+03        3.161393E+02        0.0                 0.0
+       41        41        4.282645E+06        2.069455E+03        3.293640E+02        0.0                 0.0
+       42        37        5.457297E+06        2.336086E+03        3.717996E+02        0.0                 0.0
+       43        38        5.773818E+06        2.402877E+03        3.824297E+02        0.0                 0.0
+       44        39        7.184291E+06        2.680353E+03        4.265914E+02        0.0                 0.0
+       45        49        8.046866E+06        2.836700E+03        4.514748E+02        0.0                 0.0
+       46        40        8.580448E+06        2.929240E+03        4.662031E+02        0.0                 0.0
+       47        50        8.759346E+06        2.959619E+03        4.710380E+02        0.0                 0.0
+       48        36        1.096831E+07        3.311843E+03        5.270962E+02        0.0                 0.0
+       49        35        1.277598E+07        3.574351E+03        5.688756E+02        0.0                 0.0
+       50        32        1.659964E+07        4.074266E+03        6.484395E+02        0.0                 0.0
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    12
+                                                                                                                                    
+0                                                                                                                                   
+ 
+                                              R E A L   E I G E N V A L U E S
+   MODE    EXTRACTION      EIGENVALUE            RADIANS             CYCLES            GENERALIZED         GENERALIZED
+    NO.       ORDER                                                                       MASS              STIFFNESS
+       51        31        4.355176E+07        6.599375E+03        1.050323E+03        0.0                 0.0
+       52        53        1.889757E+19        4.347134E+09        6.918679E+08        0.0                 0.0
+       53        52        7.822390E+19        8.844428E+09        1.407634E+09        0.0                 0.0
+       54        54        7.960804E+19        8.922334E+09        1.420034E+09        0.0                 0.0
+       55        59        1.148732E+21        3.389294E+10        5.394229E+09        0.0                 0.0
+       56        62        1.196241E+21        3.458672E+10        5.504648E+09        0.0                 0.0
+       57        63        1.240358E+21        3.521872E+10        5.605234E+09        0.0                 0.0
+       58        68        1.408052E+21        3.752402E+10        5.972133E+09        0.0                 0.0
+       59        61       -1.457337E+21        3.817508E+10        6.075753E+09        0.0                 0.0
+       60        60       -1.547186E+21        3.933429E+10        6.260246E+09        0.0                 0.0
+       61        64        1.760270E+21        4.195557E+10        6.677437E+09        0.0                 0.0
+       62        67        3.499459E+21        5.915622E+10        9.415005E+09        0.0                 0.0
+       63        56        3.660912E+21        6.050547E+10        9.629744E+09        0.0                 0.0
+       64        66        4.227423E+21        6.501864E+10        1.034804E+10        0.0                 0.0
+       65        57       -4.249953E+21        6.519167E+10        1.037558E+10        0.0                 0.0
+       66        65        4.689716E+21        6.848150E+10        1.089917E+10        0.0                 0.0
+       67        55        4.693745E+21        6.851091E+10        1.090385E+10        0.0                 0.0
+       68        58        4.924807E+22        2.219191E+11        3.531951E+10        0.0                 0.0
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    13
+                                                                                                                                    
+0                                                                                                                                   
+      EIGENVALUE = -4.555649E-11
+          CYCLES =  1.074225E-06         R E A L   E I G E N V E C T O R   N O .          1
+ 
+      POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
+          1001      G      0.0            0.0            0.0            0.0            0.0            0.0
+          1002      G     -7.204972E-23  -1.216805E-19   3.523385E-17   8.236506E-17  -1.518184E-17  -1.073340E-19
+          1003      G      2.018320E-20  -1.424422E-19   9.400760E-17   1.293145E-16  -2.642522E-17  -7.369356E-20
+          1004      G      1.771497E-20  -1.418769E-19   2.202842E-16   1.789814E-16  -4.377997E-17  -4.896168E-20
+          1005      G     -7.802185E-20  -1.999624E-20   3.386428E-16   2.002247E-16  -5.746646E-17  -5.020200E-21
+          1006      G      1.270796E-18   7.888911E-20   4.612240E-16   2.054792E-16  -6.057274E-17  -1.683732E-18
+          1007      G      3.401899E-18   6.758619E-20   5.860524E-16   2.069900E-16  -6.409715E-17  -2.149999E-18
+          1008      G      4.708881E-18  -2.959666E-20   7.097721E-16   2.067780E-16  -6.324450E-17  -1.984859E-18
+          1009      G      5.815900E-18  -2.519486E-20   8.195827E-16   2.068369E-16  -6.301291E-17  -2.032494E-18
+          1101      G     -7.204972E-23  -3.580260E-20   2.308686E-17   8.236506E-17  -1.518184E-17  -1.073340E-19
+          1102      G      2.018320E-20  -8.347996E-20   7.286479E-17   1.293145E-16  -2.642522E-17  -7.369356E-20
+          1103      G      1.771497E-20  -1.027027E-19   1.852558E-16   1.789814E-16  -4.377997E-17  -4.896168E-20
+          1104      G     -7.802185E-20  -1.597958E-20   2.926638E-16   2.002247E-16  -5.746646E-17  -5.020200E-21
+          1105      G      1.270796E-18   1.426043E-18   4.127597E-16   2.054792E-16  -6.057274E-17  -1.683732E-18
+          1106      G      3.401899E-18   1.787800E-18   5.347682E-16   2.069900E-16  -6.409715E-17  -2.149999E-18
+          1107      G      4.708881E-18   1.558489E-18   6.591702E-16   2.067780E-16  -6.324450E-17  -1.984859E-18
+          1201      G     -7.204972E-23  -2.075584E-19   4.738084E-17   8.236506E-17  -1.518184E-17  -1.073340E-19
+          1202      G      2.018320E-20  -2.014044E-19   1.151504E-16   1.293145E-16  -2.642522E-17  -7.369356E-20
+          1203      G      1.771497E-20  -1.810512E-19   2.553125E-16   1.789814E-16  -4.377997E-17  -4.896168E-20
+          1204      G      1.771497E-20  -1.615858E-19   2.379072E-16   1.789814E-16  -4.377997E-17  -4.896168E-20
+          1205      G     -7.802185E-20  -2.201706E-20   3.617751E-16   2.002247E-16  -5.746646E-17  -5.020200E-21
+          1206      G      1.270796E-18  -5.988747E-19   4.856067E-16   2.054792E-16  -6.057274E-17  -1.683732E-18
+          1207      G      3.401899E-18  -7.978673E-19   6.118538E-16   2.069900E-16  -6.409715E-17  -2.149999E-18
+          1208      G      4.708881E-18  -8.285752E-19   7.352303E-16   2.067780E-16  -6.324450E-17  -1.984859E-18
+          2204      G     -3.436898E-18  -6.837276E-19   1.082588E-16   1.984314E-16   2.688014E-01   9.932693E-21
+          2205      G     -7.802185E-20  -7.050686E-19   3.617751E-16   2.002247E-16   2.688014E-01  -5.020200E-21
+          2206      G     -1.385891E-18  -7.477415E-19   6.052691E-16   2.079586E-16   2.688014E-01   1.576618E-18
+          2207      G      3.401899E-18  -7.978673E-19   6.118538E-16   2.122881E-16   2.688014E-01   2.088077E-18
+          2208      G     -4.515509E-18  -8.081530E-19   9.497646E-16   2.140401E-16   2.688014E-01   2.101909E-18
+          2209      G      1.135935E-18  -4.340207E-19  -1.068656E-01   2.102918E-16   2.688014E-01   2.088077E-18
+          2210      G      1.329532E-18  -1.639657E-18  -1.068656E-01   1.982284E-16   2.688014E-01  -5.020200E-21
+          2211      G      2.166266E-20  -1.053528E-18  -1.068656E-01   2.059623E-16   2.688014E-01   1.576618E-18
+          2212      G      2.119403E-18  -1.146075E-18  -1.068656E-01   1.964351E-16   2.688014E-01   9.932693E-21
+          2213      G     -2.629775E-18  -9.051034E-19  -1.068656E-01   2.120437E-16   2.688014E-01   2.101909E-18
+       1000007      G      5.789939E-18  -2.368642E-17   7.727306E-16   2.126406E-16  -3.835072E-17  -3.648693E-18
+       1000008      G      5.781365E-18  -3.182154E-17   8.634076E-16   2.126406E-16  -3.909843E-17  -3.399080E-18
+       1000020      G      5.781365E-18  -2.797007E-17   8.191054E-16   2.126406E-16  -3.909843E-17  -3.399080E-18
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    14
+                                                                                                                                    
+0                                                                                                                                   
+      EIGENVALUE =  5.259547E+02
+          CYCLES =  3.650012E+00         R E A L   E I G E N V E C T O R   N O .          2
+ 
+      POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
+          1001      G      0.0            0.0            0.0            0.0            0.0            0.0
+          1002      G      3.281099E-13  -1.791521E-13   1.457579E-03   3.566106E-03   8.334775E-04  -5.982991E-13
+          1003      G      8.030987E-13  -3.091825E-13   3.995687E-03   5.752130E-03   1.437544E-03  -9.256578E-13
+          1004      G      1.771090E-12  -5.032696E-13   9.684125E-03   8.393435E-03   2.336817E-03  -1.247197E-12
+          1005      G      2.643293E-12  -6.529481E-13   1.530728E-02   9.933306E-03   3.023249E-03  -1.359137E-12
+          1006      G      3.518163E-12  -8.023930E-13   2.157628E-02   1.077222E-02   3.859019E-03  -1.319935E-12
+          1007      G      4.340034E-12  -9.515257E-13   2.827683E-02   1.141779E-02   4.678759E-03  -1.188427E-12
+          1008      G      5.066828E-12  -1.099440E-12   3.533354E-02   1.182697E-02   5.316886E-03  -9.562063E-13
+          1009      G      5.567518E-12  -1.230099E-12   4.171166E-02   1.196522E-02   5.860129E-03  -6.608424E-13
+          1101      G      3.281099E-13   2.995470E-13   2.124445E-03   3.566106E-03   8.334775E-04  -5.982991E-13
+          1102      G      8.030987E-13   4.314363E-13   5.145866E-03   5.752130E-03   1.437544E-03  -9.256578E-13
+          1103      G      1.771090E-12   4.946131E-13   1.155381E-02   8.393435E-03   2.336817E-03  -1.247197E-12
+          1104      G      2.643293E-12   4.344974E-13   1.772618E-02   9.933306E-03   3.023249E-03  -1.359137E-12
+          1105      G      3.518163E-12   2.536867E-13   2.466388E-02   1.077222E-02   3.859019E-03  -1.319935E-12
+          1106      G      4.340034E-12  -6.656288E-16   3.202030E-02   1.141779E-02   4.678759E-03  -1.188427E-12
+          1107      G      5.066828E-12  -3.343795E-13   3.958758E-02   1.182697E-02   5.316886E-03  -9.562063E-13
+          1201      G      3.281099E-13  -6.578512E-13   7.907140E-04   3.566106E-03   8.334775E-04  -5.982991E-13
+          1202      G      8.030987E-13  -1.049801E-12   2.845507E-03   5.752130E-03   1.437544E-03  -9.256578E-13
+          1203      G      1.771090E-12  -1.501152E-12   7.814438E-03   8.393435E-03   2.336817E-03  -1.247197E-12
+          1204      G      1.771090E-12  -1.005312E-12   8.743470E-03   8.393435E-03   2.336817E-03  -1.247197E-12
+          1205      G      2.643293E-12  -1.200051E-12   1.409031E-02   9.933306E-03   3.023249E-03  -1.359137E-12
+          1206      G      3.518163E-12  -1.333715E-12   2.002288E-02   1.077222E-02   3.859019E-03  -1.319935E-12
+          1207      G      4.340034E-12  -1.429911E-12   2.639345E-02   1.141779E-02   4.678759E-03  -1.188427E-12
+          1208      G      5.066829E-12  -1.484349E-12   3.319330E-02   1.182697E-02   5.316886E-03  -9.562063E-13
+          2204      G      1.829330E-12  -1.430893E-12   8.138592E-03   9.935195E-03   5.100951E-02  -1.359182E-12
+          2205      G      2.643293E-12  -1.430730E-12   1.409031E-02   9.933306E-03   5.100620E-02  -1.359137E-12
+          2206      G      3.484943E-12  -1.430403E-12   2.018471E-02   1.021770E-02   5.100120E-02  -1.393206E-12
+          2207      G      4.340034E-12  -1.429911E-12   2.639345E-02   1.031506E-02   5.099617E-02  -1.405040E-12
+          2208      G      5.182237E-12  -1.430076E-12   3.257391E-02   1.031697E-02   5.099281E-02  -1.405486E-12
+          2209      G      4.340033E-12  -1.988504E-12   6.119250E-03   1.031506E-02   5.099617E-02  -1.405040E-12
+          2210      G      2.643293E-12  -1.971073E-12  -6.187879E-03   9.933306E-03   5.100620E-02  -1.359137E-12
+          2211      G      3.484944E-12  -1.984290E-12  -9.149152E-05   1.021770E-02   5.100120E-02  -1.393206E-12
+          2212      G      1.829331E-12  -1.971254E-12  -1.214092E-02   9.935195E-03   5.100951E-02  -1.359182E-12
+          2213      G      5.182238E-12  -1.988846E-12   1.230104E-02   1.031697E-02   5.099281E-02  -1.405486E-12
+       1000007      G      7.730015E-11  -1.805063E-03   5.169024E-02   1.122492E-02   8.903930E-03   3.109321E-04
+       1000008      G      7.728155E-11  -1.171907E-03   3.355902E-02   1.122492E-02   7.172589E-03   2.504723E-04
+       1000020      G      7.728155E-11  -1.455716E-03   4.168623E-02   1.122492E-02   7.172589E-03   2.504723E-04
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    15
+                                                                                                                                    
+0                                                                                                                                   
+      EIGENVALUE =  1.366833E+03
+          CYCLES =  5.884071E+00         R E A L   E I G E N V E C T O R   N O .          3
+ 
+      POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
+          1001      G      0.0            0.0            0.0            0.0            0.0            0.0
+          1002      G      1.720770E-03   6.412594E-05  -3.232634E-12  -8.135451E-12   1.566535E-11  -3.624388E-03
+          1003      G      4.475810E-03   1.106273E-04  -9.014025E-12  -1.333119E-11   2.698071E-11  -5.855639E-03
+          1004      G      1.052740E-02   1.799205E-04  -2.229206E-11  -2.002601E-11   4.372752E-11  -8.566382E-03
+          1005      G      1.646026E-02   2.317177E-04  -3.580185E-11  -2.437946E-11   5.656351E-11  -1.016265E-02
+          1006      G      2.282299E-02   2.814734E-04  -4.941674E-11  -2.361115E-11   6.669209E-11  -1.088778E-02
+          1007      G      2.956958E-02   3.289985E-04  -6.325614E-11  -2.533717E-11   7.669986E-11  -1.154966E-02
+          1008      G      3.683852E-02   3.832846E-04  -7.935041E-11  -2.832292E-11   8.917415E-11  -1.204689E-02
+          1009      G      4.342943E-02   4.291251E-04  -9.503692E-11  -3.103639E-11   1.001028E-10  -1.228770E-02
+          1101      G      1.720770E-03   2.963999E-03   9.301213E-12  -8.135451E-12   1.566535E-11  -3.624388E-03
+          1102      G      4.475810E-03   4.795724E-03   1.257324E-11  -1.333119E-11   2.698071E-11  -5.855639E-03
+          1103      G      1.052740E-02   7.033883E-03   1.269433E-11  -2.002601E-11   4.372752E-11  -8.566382E-03
+          1104      G      1.646026E-02   8.362855E-03   9.454611E-12  -2.437946E-11   5.656351E-11  -1.016265E-02
+          1105      G      2.282299E-02   8.992785E-03   3.943601E-12  -2.361115E-11   6.669209E-11  -1.088778E-02
+          1106      G      2.956958E-02   9.569883E-03  -1.888581E-12  -2.533717E-11   7.669986E-11  -1.154966E-02
+          1107      G      3.683852E-02   1.002200E-02  -8.002178E-12  -2.832292E-11   8.917415E-11  -1.204689E-02
+          1201      G      1.720770E-03  -2.835747E-03  -1.576648E-11  -8.135451E-12   1.566535E-11  -3.624388E-03
+          1202      G      4.475810E-03  -4.574469E-03  -3.060129E-11  -1.333119E-11   2.698071E-11  -5.855639E-03
+          1203      G      1.052740E-02  -6.674042E-03  -5.727845E-11  -2.002601E-11   4.372752E-11  -8.566382E-03
+          1204      G      1.052740E-02  -3.268363E-03  -3.989399E-11  -2.002601E-11   4.372752E-11  -8.566382E-03
+          1205      G      1.646026E-02  -3.859122E-03  -5.857074E-11  -2.437946E-11   5.656351E-11  -1.016265E-02
+          1206      G      2.282299E-02  -4.101257E-03  -7.626275E-11  -2.361115E-11   6.669209E-11  -1.088778E-02
+          1207      G      2.956958E-02  -4.320164E-03  -9.413064E-11  -2.533717E-11   7.669986E-11  -1.154966E-02
+          1208      G      3.683852E-02  -4.466030E-03  -1.152463E-10  -2.832292E-11   8.917415E-11  -1.204689E-02
+          2204      G      1.037528E-02  -4.331032E-03  -4.395523E-11  -2.439279E-11  -1.934613E-10  -1.016276E-02
+          2205      G      1.646026E-02  -4.329227E-03  -5.857074E-11  -2.437946E-11  -1.934379E-10  -1.016265E-02
+          2206      G      2.292352E-02  -4.325617E-03  -7.545355E-11  -2.885727E-11  -1.934015E-10  -1.062787E-02
+          2207      G      2.956958E-02  -4.320164E-03  -9.413064E-11  -3.036919E-11  -1.933641E-10  -1.079063E-02
+          2208      G      3.604352E-02  -4.322021E-03  -1.123350E-10  -3.038353E-11  -1.933390E-10  -1.079767E-02
+          2209      G      2.956958E-02  -8.610124E-03  -1.725616E-11  -3.036919E-11  -1.933641E-10  -1.079063E-02
+          2210      G      1.646026E-02  -8.369524E-03   1.833308E-11  -2.437946E-11  -1.934379E-10  -1.016265E-02
+          2211      G      2.292352E-02  -8.550870E-03   1.435802E-12  -2.885727E-11  -1.934015E-10  -1.062787E-02
+          2212      G      1.037528E-02  -8.371372E-03   3.295788E-11  -2.439279E-11  -1.934613E-10  -1.016276E-02
+          2213      G      3.604352E-02  -8.614778E-03  -3.547054E-11  -3.038353E-11  -1.933390E-10  -1.079767E-02
+       1000007      G      4.312864E-02   2.159900E-02   7.542537E-04  -4.216885E-11   4.944885E-04  -1.416029E-02
+       1000008      G      4.310167E-02  -8.575184E-03  -2.994523E-04  -4.216885E-11   4.288348E-04  -1.228022E-02
+       1000020      G      4.310167E-02   5.339458E-03   1.864579E-04  -4.216885E-11   4.288348E-04  -1.228022E-02
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    16
+                                                                                                                                    
+0                                                                                                                                   
+      EIGENVALUE =  8.041588E+03
+          CYCLES =  1.427220E+01         R E A L   E I G E N V E C T O R   N O .          4
+ 
+      POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
+          1001      G      0.0            0.0            0.0            0.0            0.0            0.0
+          1002      G     -1.853910E-11  -3.564768E-12  -4.125220E-03  -8.454243E-03   9.349905E-03   3.351646E-11
+          1003      G     -4.506437E-11  -6.129586E-12  -1.017659E-02  -1.219458E-02   1.592266E-02   5.157223E-11
+          1004      G     -9.839988E-11  -9.901890E-12  -2.153393E-02  -1.435989E-02   2.518873E-02   6.908792E-11
+          1005      G     -1.457789E-10  -1.266929E-11  -3.048605E-02  -1.361949E-02   3.209820E-02   7.565029E-11
+          1006      G     -1.932004E-10  -1.526399E-11  -3.790725E-02  -1.044894E-02   3.837742E-02   7.625609E-11
+          1007      G     -2.388572E-10  -1.766560E-11  -4.307173E-02  -7.074766E-03   4.432668E-02   7.500430E-11
+          1008      G     -2.815537E-10  -2.013147E-11  -4.618197E-02  -4.302804E-03   5.023301E-02   7.415003E-11
+          1009      G     -3.177658E-10  -2.211474E-11  -4.757973E-02  -3.074582E-03   5.505922E-02   7.632411E-11
+          1101      G     -1.853910E-11  -3.038129E-11   3.355638E-03  -8.454243E-03   9.349905E-03   3.351646E-11
+          1102      G     -4.506437E-11  -4.739253E-11   2.563127E-03  -1.219458E-02   1.592266E-02   5.157223E-11
+          1103      G     -9.839988E-11  -6.517914E-11  -1.380420E-03  -1.435989E-02   2.518873E-02   6.908792E-11
+          1104      G     -1.457789E-10  -7.319709E-11  -4.804281E-03  -1.361949E-02   3.209820E-02   7.565029E-11
+          1105      G     -1.932004E-10  -7.627648E-11  -7.201478E-03  -1.044894E-02   3.837742E-02   7.625609E-11
+          1106      G     -2.388572E-10  -7.767654E-11  -7.605961E-03  -7.074766E-03   4.432668E-02   7.500430E-11
+          1107      G     -2.815537E-10  -7.945891E-11  -5.990543E-03  -4.302804E-03   5.023301E-02   7.415003E-11
+          1201      G     -1.853910E-11   2.325175E-11  -1.160608E-02  -8.454243E-03   9.349905E-03   3.351646E-11
+          1202      G     -4.506437E-11   3.513336E-11  -2.291631E-02  -1.219458E-02   1.592266E-02   5.157223E-11
+          1203      G     -9.839988E-11   4.537536E-11  -4.168743E-02  -1.435989E-02   2.518873E-02   6.908792E-11
+          1204      G     -9.839988E-11   1.790853E-11  -3.167332E-02  -1.435989E-02   2.518873E-02   6.908792E-11
+          1205      G     -1.457789E-10   1.778273E-11  -4.340675E-02  -1.361949E-02   3.209820E-02   7.565029E-11
+          1206      G     -1.932004E-10   1.543188E-11  -5.335557E-02  -1.044894E-02   3.837742E-02   7.625609E-11
+          1207      G     -2.388572E-10   1.252639E-11  -6.091485E-02  -7.074766E-03   4.432668E-02   7.500430E-11
+          1208      G     -2.815537E-10   9.716637E-12  -6.640260E-02  -4.302804E-03   5.023301E-02   7.415003E-11
+          2204      G     -1.006128E-10   1.285345E-11  -3.521080E-02  -1.366024E-02  -1.316523E-01   7.561225E-11
+          2205      G     -1.457789E-10   1.279901E-11  -4.340675E-02  -1.361949E-02  -1.315808E-01   7.565029E-11
+          2206      G     -1.921110E-10   1.269019E-11  -5.198197E-02  -1.447193E-02  -1.314722E-01   7.709406E-11
+          2207      G     -2.388572E-10   1.252639E-11  -6.091485E-02  -1.481224E-02  -1.313623E-01   7.790241E-11
+          2208      G     -2.859978E-10   1.258178E-11  -6.982642E-02  -1.485419E-02  -1.312887E-01   7.820223E-11
+          2209      G     -2.388572E-10   4.349752E-11  -8.690007E-03  -1.481224E-02  -1.313623E-01   7.790241E-11
+          2210      G     -1.457789E-10   4.287479E-11   8.904962E-03  -1.361949E-02  -1.315808E-01   7.565029E-11
+          2211      G     -1.921110E-10   4.333996E-11   2.865451E-04  -1.447193E-02  -1.314722E-01   7.709406E-11
+          2212      G     -1.006128E-10   4.291410E-11   1.712934E-02  -1.366024E-02  -1.316523E-01   7.561225E-11
+          2213      G     -2.859978E-10   4.367212E-11  -1.763084E-02  -1.485419E-02  -1.312887E-01   7.820223E-11
+       1000007      G      2.299944E-10  -1.048845E-03   3.003498E-02  -9.287701E-03   6.970549E-02   2.434170E-03
+       1000008      G      2.291482E-10   3.810035E-03  -1.091051E-01  -9.287701E-03   5.432412E-02   1.897041E-03
+       1000020      G      2.291482E-10   1.660510E-03  -4.755077E-02  -9.287701E-03   5.432412E-02   1.897041E-03
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    17
+                                                                                                                                    
+0                                                                                                                                   
+      EIGENVALUE =  1.077091E+04
+          CYCLES =  1.651757E+01         R E A L   E I G E N V E C T O R   N O .          5
+ 
+      POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
+          1001      G      0.0            0.0            0.0            0.0            0.0            0.0
+          1002      G      2.319248E-03  -2.520126E-03  -2.335667E-11  -3.775492E-11  -4.458156E-11  -3.083067E-03
+          1003      G      5.026972E-03  -4.328170E-03  -5.070828E-11  -4.366291E-11  -7.556818E-11  -4.167637E-03
+          1004      G      9.448700E-03  -6.972450E-03  -8.565072E-11  -2.111354E-11  -1.183422E-10  -4.051292E-03
+          1005      G      1.227348E-02  -8.948388E-03  -9.184850E-11   1.918202E-11  -1.477389E-10  -2.677011E-03
+          1006      G      1.419983E-02  -1.083674E-02  -8.037645E-11   4.993677E-11  -1.588639E-10  -7.931194E-04
+          1007      G      1.453975E-02  -1.261570E-02  -4.110189E-11   1.079132E-10  -1.655064E-10   2.103490E-03
+          1008      G      1.245181E-02  -1.415458E-02   4.348594E-11   1.821328E-10  -1.818678E-10   5.674370E-03
+          1009      G      8.660068E-03  -1.538372E-02   1.571521E-10   2.542218E-10  -1.931626E-10   8.959769E-03
+          1101      G      2.319248E-03  -5.336391E-05  -5.902638E-11  -3.775492E-11  -4.458156E-11  -3.083067E-03
+          1102      G      5.026972E-03  -9.936435E-04  -1.111704E-10  -4.366291E-11  -7.556818E-11  -4.167637E-03
+          1103      G      9.448700E-03  -3.731012E-03  -1.803363E-10  -2.111354E-11  -1.183422E-10  -4.051292E-03
+          1104      G      1.227348E-02  -6.806511E-03  -2.100544E-10   1.918202E-11  -1.477389E-10  -2.677011E-03
+          1105      G      1.419983E-02  -1.020217E-02  -2.074835E-10   4.993677E-11  -1.588639E-10  -7.931194E-04
+          1106      G      1.453975E-02  -1.429870E-02  -1.735235E-10   1.079132E-10  -1.655064E-10   2.103490E-03
+          1107      G      1.245181E-02  -1.869464E-02  -1.020265E-10   1.821328E-10  -1.818678E-10   5.674370E-03
+          1201      G      2.319248E-03  -4.986888E-03   1.231303E-11  -3.775492E-11  -4.458156E-11  -3.083067E-03
+          1202      G      5.026972E-03  -7.662696E-03   9.753817E-12  -4.366291E-11  -7.556818E-11  -4.167637E-03
+          1203      G      9.448700E-03  -1.021389E-02   9.034850E-12  -2.111354E-11  -1.183422E-10  -4.051292E-03
+          1204      G      9.448700E-03  -8.603244E-03  -3.801365E-11  -2.111354E-11  -1.183422E-10  -4.051292E-03
+          1205      G      1.227348E-02  -1.002598E-02  -3.237816E-11   1.918202E-11  -1.477389E-10  -2.677011E-03
+          1206      G      1.419983E-02  -1.115600E-02  -1.642789E-11   4.993677E-11  -1.588639E-10  -7.931194E-04
+          1207      G      1.453975E-02  -1.176897E-02   2.552050E-11   1.079132E-10  -1.655064E-10   2.103490E-03
+          1208      G      1.245181E-02  -1.187044E-02   1.166944E-10   1.821328E-10  -1.818678E-10   5.674370E-03
+          2204      G      1.068709E-02  -1.190068E-02  -4.399826E-11   1.932170E-11  -4.211133E-13  -2.684631E-03
+          2205      G      1.227348E-02  -1.187864E-02  -3.237816E-11   1.918202E-11  -6.661326E-13  -2.677011E-03
+          2206      G      1.349751E-02  -1.183462E-02  -8.395640E-12   4.382697E-11  -1.090674E-12  -2.253871E-03
+          2207      G      1.453975E-02  -1.176897E-02   2.552050E-11   5.229587E-11  -1.559724E-12  -2.151821E-03
+          2208      G      1.586892E-02  -1.179048E-02   5.701712E-11   5.247996E-11  -1.882643E-12  -2.189969E-03
+          2209      G      1.453975E-02  -1.262445E-02   2.614059E-11   5.229587E-11  -1.559724E-12  -2.151821E-03
+          2210      G      1.227348E-02  -1.294292E-02  -3.211333E-11   1.918202E-11  -6.661326E-13  -2.677011E-03
+          2211      G      1.349751E-02  -1.273068E-02  -7.962028E-12   4.382697E-11  -1.090674E-12  -2.253871E-03
+          2212      G      1.068709E-02  -1.296799E-02  -4.383084E-11   1.932170E-11  -4.211133E-13  -2.684631E-03
+          2213      G      1.586892E-02  -1.266113E-02   5.776559E-11   5.247996E-11  -1.882643E-12  -2.189969E-03
+       1000007      G      1.039713E-02  -5.559957E-02  -1.941580E-03   2.744543E-10  -1.644474E-03   4.709158E-02
+       1000008      G      1.034589E-02  -4.149687E-03  -1.449099E-04   2.744543E-10  -3.126916E-04   8.954311E-03
+       1000020      G      1.034589E-02  -1.429576E-02  -4.992190E-04   2.744543E-10  -3.126916E-04   8.954311E-03
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    18
+                                                                                                                                    
+0                                                                                                                                   
+      EIGENVALUE =  3.302178E+04
+          CYCLES =  2.892147E+01         R E A L   E I G E N V E C T O R   N O .          6
+ 
+      POINT ID.   TYPE          T1             T2             T3             R1             R2             R3
+          1001      G      0.0            0.0            0.0            0.0            0.0            0.0
+          1002      G     -6.892871E-11  -1.159250E-10   8.667731E-03   1.270467E-02   2.384688E-02   8.108662E-11
+          1003      G     -1.421647E-10  -1.969721E-10   1.781642E-02   1.317099E-02   3.888441E-02   1.015240E-10
+          1004      G     -2.465537E-10  -3.100976E-10   2.721241E-02   2.708892E-03   5.579275E-02   7.864260E-11
+          1005      G     -2.946289E-10  -3.874200E-10   2.554523E-02  -1.152433E-02   6.405546E-02   2.414456E-11
+          1006      G     -3.084942E-10  -4.525349E-10   1.671658E-02  -2.019602E-02   6.431465E-02  -1.823492E-11
+          1007      G     -2.828134E-10  -5.035819E-10   1.564666E-03  -2.951005E-02   5.955262E-02  -7.349522E-11
+          1008      G     -2.083968E-10  -5.251468E-10  -1.960682E-02  -3.591346E-02   5.331579E-02  -1.072713E-10
+          1009      G     -1.257288E-10  -5.301065E-10  -4.017744E-02  -3.800020E-02   4.511611E-02  -1.144927E-10
+          1101      G     -6.892871E-11  -1.808024E-10   2.774762E-02   1.270467E-02   2.384688E-02   8.108662E-11
+          1102      G     -1.421647E-10  -2.782014E-10   4.892784E-02   1.317099E-02   3.888441E-02   1.015240E-10
+          1103      G     -2.465537E-10  -3.730196E-10   7.185219E-02   2.708892E-03   5.579275E-02   7.864260E-11
+          1104      G     -2.946289E-10  -4.067381E-10   7.679600E-02  -1.152433E-02   6.405546E-02   2.414456E-11
+          1105      G     -3.084942E-10  -4.379452E-10   6.817473E-02  -2.019602E-02   6.431465E-02  -1.823492E-11
+          1106      G     -2.828134E-10  -4.447784E-10   4.921272E-02  -2.951005E-02   5.955262E-02  -7.349522E-11
+          1107      G     -2.083968E-10  -4.393190E-10   2.305114E-02  -3.591346E-02   5.331579E-02  -1.072713E-10
+          1201      G     -6.892871E-11  -5.104759E-11  -1.041216E-02   1.270467E-02   2.384688E-02   8.108662E-11
+          1202      G     -1.421647E-10  -1.157427E-10  -1.329500E-02   1.317099E-02   3.888441E-02   1.015240E-10
+          1203      G     -2.465537E-10  -2.471757E-10  -1.742737E-02   2.708892E-03   5.579275E-02   7.864260E-11
+          1204      G     -2.465537E-10  -2.784411E-10   4.753783E-03   2.708892E-03   5.579275E-02   7.864260E-11
+          1205      G     -2.946289E-10  -3.777009E-10  -2.394463E-04  -1.152433E-02   6.405546E-02   2.414456E-11
+          1206      G     -3.084942E-10  -4.598751E-10  -9.172433E-03  -2.019602E-02   6.431465E-02  -1.823492E-11
+          1207      G     -2.828134E-10  -5.331664E-10  -2.240745E-02  -2.951005E-02   5.955262E-02  -7.349522E-11
+          1208      G     -2.083968E-10  -5.683274E-10  -4.106838E-02  -3.591346E-02   5.331579E-02  -1.072713E-10
+          2204      G     -2.828150E-10  -5.500541E-10   6.839021E-03  -1.171254E-02  -3.125161E-02   2.055770E-11
+          2205      G     -2.946289E-10  -5.472315E-10  -2.394463E-04  -1.152433E-02  -3.092147E-02   2.414456E-11
+          2206      G     -2.943586E-10  -5.416083E-10  -1.008218E-02  -1.748287E-02  -3.038473E-02   1.191420E-12
+          2207      G     -2.828134E-10  -5.331664E-10  -2.240745E-02  -1.977206E-02  -2.981376E-02  -8.030622E-12
+          2208      G     -2.790877E-10  -5.359782E-10  -3.445818E-02  -1.999444E-02  -2.942369E-02  -9.596394E-12
+          2209      G     -2.828134E-10  -5.363591E-10  -1.055459E-02  -1.977206E-02  -2.981376E-02  -8.030622E-12
+          2210      G     -2.946289E-10  -5.376325E-10   1.205379E-02  -1.152433E-02  -3.092147E-02   2.414456E-11
+          2211      G     -2.943586E-10  -5.411347E-10   1.997680E-03  -1.748287E-02  -3.038473E-02   1.191420E-12
+          2212      G     -2.828150E-10  -5.418811E-10   1.926351E-02  -1.171254E-02  -3.125161E-02   2.055770E-11
+          2213      G     -2.790877E-10  -5.397934E-10  -2.276040E-02  -1.999444E-02  -2.942369E-02  -9.596394E-12
+       1000007      G      3.446412E-10   4.339529E-04  -1.242679E-02  -4.286322E-02   1.436691E-02   5.017037E-04
+       1000008      G      3.394346E-10   3.004684E-03  -8.604288E-02  -4.286322E-02   4.049967E-02   1.414280E-03
+       1000020      G      3.394346E-10   1.402172E-03  -4.015295E-02  -4.286322E-02   4.049967E-02   1.414280E-03
+1                                                       **STUDENT EDITION*    MARCH   3, 2025  MSC Nastran  5/13/24   PAGE    19
+                                                                                                                                    
+0                                                                                                                                   
+ * * * *  D B D I C T   P R I N T  * * * *      SUBDMAP = PRTSUM  ,  DMAP STATEMENT NO.     75
+
+
+
+0                                   * * * *  A N A L Y S I S  S U M M A R Y  T A B L E  * * * *
+0 SEID  PEID PROJ VERS APRCH      SEMG SEMR SEKR SELG SELR MODES DYNRED SOLLIN SOLNL LOOPID DESIGN CYCLE SENSITIVITY
+ -------------------------------------------------------------------------------------------------------------------
+     0     0    1    1 '        '    T    T    T    T    T     T      F      T     F     -1            0           F
+0SEID = SUPERELEMENT ID.
+ PEID = PRIMARY SUPERELEMENT ID OF IMAGE SUPERELEMENT.
+ PROJ = PROJECT ID NUMBER.
+ VERS = VERSION ID.
+ APRCH = BLANK FOR STRUCTURAL ANALYSIS.  HEAT FOR HEAT TRANSFER ANALYSIS.
+ SEMG = STIFFNESS AND MASS MATRIX GENERATION STEP.
+ SEMR = MASS MATRIX REDUCTION STEP (INCLUDES EIGENVALUE SOLUTION FOR MODES).
+ SEKR = STIFFNESS MATRIX REDUCTION STEP.
+ SELG = LOAD MATRIX GENERATION STEP.
+ SELR = LOAD MATRIX REDUCTION STEP. 
+ MODES = T (TRUE) IF NORMAL MODES OR BUCKLING MODES CALCULATED.
+ DYNRED = T (TRUE) MEANS GENERALIZED DYNAMIC AND/OR COMPONENT MODE REDUCTION PERFORMED.
+ SOLLIN = T (TRUE) IF LINEAR SOLUTION EXISTS IN DATABASE.
+ LOOPID = THE LAST LOOPID VALUE USED IN THE NONLINEAR ANALYSIS.  USEFUL FOR RESTARTS.
+ SOLNL = T (TRUE) IF NONLINEAR SOLUTION EXISTS IN DATABASE.
+ DESIGN CYCLE = THE LAST DESIGN CYCLE (ONLY VALID IN OPTIMIZATION).
+ SENSITIVITY = SENSITIVITY MATRIX GENERATION FLAG.
+ 
+ No PARAM values were set in the Control File.
+ 
+1                                        * * * END OF JOB * * *
+ 
+ 
+ No Symbolic Replacement variables or values were specified.
+
